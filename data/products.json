@@ -1766,9 +1766,10 @@
       "edition": "Undated",
       "type": "planner",
       "version": "undated",
-      "hidden": true,
+      "hidden": false,
       "image": "images/hero.jpg",
-      "description": "",
+      "description": "The Elegance Hour without printed dates, so you can start any month you like.",
+      "orientation": "landscape",
       "pageGroups": [],
       "pages": []
     },
