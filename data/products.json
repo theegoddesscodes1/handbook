@@ -5585,6 +5585,847 @@
       ]
     },
     {
+      "handle": "les-enigmes-puzzle-book",
+      "aliases": [
+        "les-enigmes"
+      ],
+      "name": "Les Énigmes",
+      "edition": "Volume One",
+      "type": "puzzlebook",
+      "version": "edition",
+      "hidden": false,
+      "image": "images/hero.jpg",
+      "description": "822 puzzles in fifteen kinds, with a solver's handbook, nudges and every answer, across 914 linked pages.",
+      "pageGroups": [
+        {
+          "id": "start",
+          "name": "Start"
+        },
+        {
+          "id": "puzzles",
+          "name": "Puzzles"
+        },
+        {
+          "id": "cases",
+          "name": "Case Files"
+        },
+        {
+          "id": "help",
+          "name": "Help & Answers"
+        },
+        {
+          "id": "handbook",
+          "name": "Handbook"
+        }
+      ],
+      "pages": [
+        {
+          "id": "cover",
+          "name": "Cover",
+          "group": "start",
+          "image": "images/les-enigmes/cover.jpg",
+          "about": "The first page of the book.",
+          "links": [
+            {
+              "x": 50.0,
+              "y": 50.0,
+              "label": "The cover",
+              "goesTo": "Home",
+              "text": "Tap anywhere on the cover to open Home."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Use reading mode to tap",
+              "text": "Links only work when your app is in reading or view mode, not while the pen is selected."
+            }
+          ]
+        },
+        {
+          "id": "home",
+          "name": "Home",
+          "group": "start",
+          "image": "images/les-enigmes/home.jpg",
+          "about": "The front page: the contents, the case files and a place to start for every kind of evening.",
+          "links": [
+            {
+              "x": 71.8,
+              "y": 21.1,
+              "label": "Section G button",
+              "goesTo": "The Case Files",
+              "text": "Opens the start of the sixty case files."
+            },
+            {
+              "x": 78.4,
+              "y": 34.0,
+              "label": "Contents rows",
+              "goesTo": "That section",
+              "text": "Each row opens the first page of its section, from A Sudoku to H Riddles."
+            },
+            {
+              "x": 78.4,
+              "y": 59.3,
+              "label": "Handbook, Nudges and Answers",
+              "goesTo": "That part of the book",
+              "text": "The three rows under the sections open the Solver's Handbook, the nudges and the answers."
+            },
+            {
+              "x": 15.2,
+              "y": 70.6,
+              "label": "Pick by mood",
+              "goesTo": "A puzzle to start with",
+              "text": "Each of the four picks opens a puzzle that suits the time you have."
+            },
+            {
+              "x": 10.3,
+              "y": 95.5,
+              "label": "Home in the menu",
+              "goesTo": "Home",
+              "text": "Home is the first button in the menu along the bottom of every page."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Start anywhere",
+              "text": "The sections don't need to be done in order. Pick whatever suits the evening."
+            }
+          ]
+        },
+        {
+          "id": "section",
+          "name": "Section Opener",
+          "group": "start",
+          "image": "images/les-enigmes/section.jpg",
+          "about": "Every section opens with its levels, a short read and the techniques it uses. Shown: Sudoku.",
+          "links": [
+            {
+              "x": 78.4,
+              "y": 15.8,
+              "label": "Level rows",
+              "goesTo": "The first puzzle of that level",
+              "text": "Each row opens the first puzzle of that level, with the page number beside it."
+            },
+            {
+              "x": 80.8,
+              "y": 46.0,
+              "label": "Techniques",
+              "goesTo": "That page of the Solver's Handbook",
+              "text": "Each technique opens its page in the handbook."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Your best times",
+              "text": "Each opener has space to write your best time at every level."
+            }
+          ]
+        },
+        {
+          "id": "sudoku",
+          "name": "Sudoku",
+          "group": "puzzles",
+          "image": "images/les-enigmes/sudoku.jpg",
+          "about": "Three hundred grids in four levels, each with its own page, a short read and letters.",
+          "links": [
+            {
+              "x": 85.0,
+              "y": 10.6,
+              "label": "Level buttons",
+              "goesTo": "The first grid of that level",
+              "text": "Jump to Easy, Medium, Hard or Expert. The filled one is the level you are on."
+            },
+            {
+              "x": 72.0,
+              "y": 35.4,
+              "label": "Answer",
+              "goesTo": "This grid, solved",
+              "text": "Opens the answer page with this grid filled in."
+            },
+            {
+              "x": 82.8,
+              "y": 35.4,
+              "label": "Next",
+              "goesTo": "The next grid",
+              "text": "Opens the next grid at this level."
+            },
+            {
+              "x": 80.6,
+              "y": 42.4,
+              "label": "The key technique",
+              "goesTo": "That page of the Solver's Handbook",
+              "text": "Opens the handbook page for the technique this grid needs."
+            },
+            {
+              "x": 76.5,
+              "y": 56.1,
+              "label": "More grids",
+              "goesTo": "Another grid at this level",
+              "text": "The two numbers open the next grids at the same level."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Small numbers in pencil",
+              "text": "Write answers with your pen and the small candidate numbers with a pencil or lighter colour, so they are easy to erase."
+            }
+          ]
+        },
+        {
+          "id": "numbers",
+          "name": "Number Puzzles",
+          "group": "puzzles",
+          "image": "images/les-enigmes/numbers.jpg",
+          "about": "Killer sudoku, kakuro, futoshiki, number fill and nonograms all share this layout. Shown: Killer Sudoku.",
+          "links": [
+            {
+              "x": 20.7,
+              "y": 88.9,
+              "label": "Next puzzles",
+              "goesTo": "Those puzzles",
+              "text": "The numbers along the bottom open the next puzzles of the same kind."
+            },
+            {
+              "x": 80.3,
+              "y": 88.9,
+              "label": "Answer",
+              "goesTo": "The answer page",
+              "text": "Opens the page with this puzzle solved."
+            },
+            {
+              "x": 91.2,
+              "y": 88.9,
+              "label": "Next",
+              "goesTo": "The next puzzle",
+              "text": "Opens the next puzzle of the same kind."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "The rules sit beside the grid",
+              "text": "Every puzzle shows its own rules, so you never need to look them up."
+            }
+          ]
+        },
+        {
+          "id": "crossword",
+          "name": "Crosswords",
+          "group": "puzzles",
+          "image": "images/les-enigmes/crossword.jpg",
+          "about": "Twenty-five quick and fifteen tougher crosswords, with the clues beside the grid.",
+          "links": [
+            {
+              "x": 20.4,
+              "y": 88.9,
+              "label": "Next puzzles",
+              "goesTo": "Those crosswords",
+              "text": "The numbers along the bottom open the next crosswords."
+            },
+            {
+              "x": 80.5,
+              "y": 88.9,
+              "label": "Answer",
+              "goesTo": "The answer page",
+              "text": "Opens the filled-in grid for this crossword."
+            },
+            {
+              "x": 91.2,
+              "y": 88.9,
+              "label": "Next",
+              "goesTo": "The next crossword",
+              "text": "Opens the next crossword."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Zoom in to write",
+              "text": "Pinch to zoom on the grid so your letters land neatly in each square."
+            }
+          ]
+        },
+        {
+          "id": "cryptogram",
+          "name": "Cryptograms",
+          "group": "puzzles",
+          "image": "images/les-enigmes/cryptogram.jpg",
+          "about": "Famous lines in code: each letter stands for another. Codewords follow in the same section.",
+          "links": [
+            {
+              "x": 21.9,
+              "y": 88.9,
+              "label": "Next pages",
+              "goesTo": "Those pages",
+              "text": "The page numbers along the bottom open the next cryptograms."
+            },
+            {
+              "x": 80.1,
+              "y": 88.9,
+              "label": "Answers",
+              "goesTo": "The answer page",
+              "text": "Opens the decoded lines for this page."
+            },
+            {
+              "x": 91.2,
+              "y": 88.9,
+              "label": "Next",
+              "goesTo": "The next page",
+              "text": "Opens the next page of cryptograms."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Letter frequency",
+              "text": "Stuck? Technique 09 in the Solver's Handbook shows how to crack a code from its most common letters."
+            }
+          ]
+        },
+        {
+          "id": "logic",
+          "name": "Logic Grids",
+          "group": "puzzles",
+          "image": "images/les-enigmes/logic.jpg",
+          "about": "Sixty grids from starter to advanced. Read the clues, then mark the grid.",
+          "links": [
+            {
+              "x": 67.5,
+              "y": 88.9,
+              "label": "Nudges",
+              "goesTo": "The nudges for this grid",
+              "text": "A small first fact, then a bigger one, before you look at the answer."
+            },
+            {
+              "x": 80.3,
+              "y": 88.9,
+              "label": "Answer",
+              "goesTo": "The answer page",
+              "text": "Opens the solved grid."
+            },
+            {
+              "x": 91.2,
+              "y": 88.9,
+              "label": "Next",
+              "goesTo": "The next grid",
+              "text": "Opens the next logic grid."
+            },
+            {
+              "x": 15.2,
+              "y": 88.9,
+              "label": "Next grids",
+              "goesTo": "Those grids",
+              "text": "The numbers along the bottom open the next grids."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Mark both kinds of fact",
+              "text": "An X for what can't be true and a dot for what must be: Technique 12 in the handbook shows how."
+            }
+          ]
+        },
+        {
+          "id": "case-1",
+          "name": "Case File, Part One",
+          "group": "cases",
+          "image": "images/les-enigmes/case-1.jpg",
+          "about": "Every case runs over two pages. Part one has the story, the floor plan, the rules of the evening and four exhibits.",
+          "links": [
+            {
+              "x": 84.7,
+              "y": 47.4,
+              "label": "What the guests said",
+              "goesTo": "Part two of this case",
+              "text": "Opens the second page, with every guest's statements."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Mark the floor plan",
+              "text": "Write guests' initials in the rooms as you work out where each one was."
+            }
+          ]
+        },
+        {
+          "id": "case-2",
+          "name": "Case File, Part Two",
+          "group": "cases",
+          "image": "images/les-enigmes/case-2.jpg",
+          "about": "What each guest said, the deduction grid and your verdict.",
+          "links": [
+            {
+              "x": 76.7,
+              "y": 10.3,
+              "label": "Nudges",
+              "goesTo": "The nudges for this case",
+              "text": "Two nudges per case, from a gentle push to the first real deduction."
+            },
+            {
+              "x": 89.0,
+              "y": 10.3,
+              "label": "Solution",
+              "goesTo": "The full solution",
+              "text": "Opens the worked solution: the liar test, every step and the reveal."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Cross out the cleared",
+              "text": "Tick each guest off under Still in the frame as you clear them."
+            }
+          ]
+        },
+        {
+          "id": "riddles",
+          "name": "Riddles",
+          "group": "puzzles",
+          "image": "images/les-enigmes/riddles.jpg",
+          "about": "Twenty-six old riddles and twenty-six new ones, each with a hint.",
+          "links": [
+            {
+              "x": 81.5,
+              "y": 18.2,
+              "label": "Hint",
+              "goesTo": "The hint page",
+              "text": "Opens the hints for this page, one line per riddle."
+            },
+            {
+              "x": 82.3,
+              "y": 21.8,
+              "label": "Answer",
+              "goesTo": "The riddle answers",
+              "text": "Opens the answers to every riddle."
+            },
+            {
+              "x": 46.2,
+              "y": 35.3,
+              "label": "Hint, under each riddle",
+              "goesTo": "The hint page",
+              "text": "Each riddle has its own hint link."
+            },
+            {
+              "x": 91.2,
+              "y": 10.3,
+              "label": "Next",
+              "goesTo": "The next page of riddles",
+              "text": "Opens the next page of riddles."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Write the answer on the line",
+              "text": "Each riddle has a short line for your answer."
+            }
+          ]
+        },
+        {
+          "id": "nudges",
+          "name": "Nudges & Hints",
+          "group": "help",
+          "image": "images/les-enigmes/nudges.jpg",
+          "about": "The front of the nudges: logic grids, case files and riddles.",
+          "links": [
+            {
+              "x": 50.0,
+              "y": 23.2,
+              "label": "The three rows",
+              "goesTo": "Those nudges",
+              "text": "Each row opens the nudges for logic grids, case files or riddles."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "From the puzzle",
+              "text": "You will usually arrive here from the Nudges button on a puzzle, which opens the right page directly."
+            }
+          ]
+        },
+        {
+          "id": "nudge-page",
+          "name": "Nudges Page",
+          "group": "help",
+          "image": "images/les-enigmes/nudge-page.jpg",
+          "about": "Each case or grid has a small nudge and a bigger one. Shown: case files.",
+          "links": [
+            {
+              "x": 8.9,
+              "y": 19.4,
+              "label": "Back to p.",
+              "goesTo": "That puzzle",
+              "text": "Takes you back to the puzzle the nudge belongs to."
+            },
+            {
+              "x": 91.2,
+              "y": 10.3,
+              "label": "Next",
+              "goesTo": "The next nudges page",
+              "text": "Opens the next page of nudges."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "One at a time",
+              "text": "Read the small nudge first and go back to the puzzle before reading the bigger one."
+            }
+          ]
+        },
+        {
+          "id": "answers",
+          "name": "Answers Index",
+          "group": "help",
+          "image": "images/les-enigmes/answers.jpg",
+          "about": "Every answer, section by section.",
+          "links": [
+            {
+              "x": 50.0,
+              "y": 17.5,
+              "label": "Section rows",
+              "goesTo": "That section's answers",
+              "text": "Each row opens the first answer page for that section."
+            },
+            {
+              "x": 13.6,
+              "y": 67.8,
+              "label": "Nudges & hints",
+              "goesTo": "The nudges",
+              "text": "Opens the nudges, for when you want help rather than the answer."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Straight from the puzzle",
+              "text": "The Answer button on each puzzle opens its own answer page, so you rarely need this index."
+            }
+          ]
+        },
+        {
+          "id": "answer-page",
+          "name": "Answer Page",
+          "group": "help",
+          "image": "images/les-enigmes/answer-page.jpg",
+          "about": "Solved grids, nine to a page. Shown: sudoku.",
+          "links": [
+            {
+              "x": 10.9,
+              "y": 33.9,
+              "label": "Back to p.",
+              "goesTo": "That puzzle",
+              "text": "Under each solved grid, takes you back to the puzzle."
+            },
+            {
+              "x": 50.0,
+              "y": 83.1,
+              "label": "Previous and next",
+              "goesTo": "More answers",
+              "text": "The buttons at the bottom open the answer pages before and after."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Givens and solved numbers",
+              "text": "Printed givens are in black and solved numbers are in the edition colour."
+            }
+          ]
+        },
+        {
+          "id": "solution",
+          "name": "Case Solution",
+          "group": "help",
+          "image": "images/les-enigmes/solution.jpg",
+          "about": "The worked solution to a case: who took it, the liar test, each step and the reveal.",
+          "links": [
+            {
+              "x": 85.9,
+              "y": 10.3,
+              "label": "Back to the case",
+              "goesTo": "The case",
+              "text": "Takes you back to part one of the case."
+            },
+            {
+              "x": 26.3,
+              "y": 89.5,
+              "label": "Next case",
+              "goesTo": "The next case",
+              "text": "Opens part one of the next case."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Spoilers",
+              "text": "Solutions sit at the back of the book, so you only see them when you tap through."
+            }
+          ]
+        },
+        {
+          "id": "handbook",
+          "name": "The Solver's Handbook",
+          "group": "handbook",
+          "image": "images/les-enigmes/handbook.jpg",
+          "about": "Twelve techniques with diagrams, from hidden singles to the liar test.",
+          "links": [
+            {
+              "x": 17.3,
+              "y": 16.2,
+              "label": "Contents",
+              "goesTo": "That technique",
+              "text": "Each row in the left column opens that technique."
+            },
+            {
+              "x": 38.3,
+              "y": 77.4,
+              "label": "Grids that need it",
+              "goesTo": "That puzzle",
+              "text": "Each button opens a puzzle in the book that uses this technique."
+            },
+            {
+              "x": 89.2,
+              "y": 84.1,
+              "label": "Previous and next",
+              "goesTo": "The next technique",
+              "text": "The buttons at the bottom step through the techniques in order."
+            },
+            {
+              "x": 9.1,
+              "y": 2.9,
+              "label": "LES ÉNIGMES, top left",
+              "goesTo": "Home",
+              "text": "The name at the top left of every page opens Home."
+            },
+            {
+              "x": 55.6,
+              "y": 95.5,
+              "label": "The menu",
+              "goesTo": "That section",
+              "text": "Home, Sudoku, Numbers, Words, Logic, Cases, Riddles and Answers sit along the bottom of every page. The one in white is the section you are in."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Practise straight away",
+              "text": "Tap a grid under the technique to try it on a real puzzle."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "handle": "a-retenir-notebook",
       "aliases": [
         "a-retenir"
