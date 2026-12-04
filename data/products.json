@@ -104,12 +104,20 @@
           "group": "start",
           "image": "images/the-archive/cover.jpg",
           "about": "Where your planner opens, and where the logo on every page brings you back to.",
-          "links": [],
+          "links": [
+            {
+              "x": 12.6,
+              "y": 92.0,
+              "label": "The Archive, 2027 Edition",
+              "goesTo": "The Index",
+              "text": "Tap the name at the bottom left to open the index."
+            }
+          ],
           "tips": [
             {
               "icon": "link",
               "title": "Getting in",
-              "text": "The cover has no links. Swipe to the next page, or tap the three lines on any page to reach the index."
+              "text": "Tap The Archive at the bottom left to open the index, or swipe to the next page."
             }
           ]
         },
@@ -128,6 +136,13 @@
               "text": "The three lines at the top of every page take you back to the index."
             },
             {
+              "x": 13.2,
+              "y": 5.0,
+              "label": "ARCHIVE INFO",
+              "goesTo": "The Index",
+              "text": "The page title takes you to the index."
+            },
+            {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
@@ -135,14 +150,14 @@
               "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
-              "x": 40.2,
+              "x": 40.3,
               "y": 91.4,
               "label": "support@lilacdesk.com",
               "goesTo": "A new email to me",
               "text": "Opens an email to support@lilacdesk.com, for setup help or questions."
             },
             {
-              "x": 22.2,
+              "x": 22.1,
               "y": 96.1,
               "label": "lilacdesk.com",
               "goesTo": "The Lilac Desk shop",
@@ -152,15 +167,8 @@
               "x": 44.5,
               "y": 96.1,
               "label": "Social buttons",
-              "goesTo": "My Pinterest, TikTok and Instagram",
+              "goesTo": "My Pinterest, TikTok, Instagram and YouTube",
               "text": "Each button opens that profile, so you can share your setup with #mylilacdesk."
-            },
-            {
-              "x": 9.7,
-              "y": 92.4,
-              "label": "Lilac Desk logo",
-              "goesTo": "The cover",
-              "text": "The logo on every page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -186,30 +194,37 @@
               "text": "The three lines at the top of every page bring you back here."
             },
             {
-              "x": 86.9,
+              "x": 11.1,
+              "y": 5.1,
+              "label": "THE INDEX",
+              "goesTo": "The cover",
+              "text": "The page title closes the planner and takes you to the cover."
+            },
+            {
+              "x": 87.3,
               "y": 30.5,
               "label": "yearly overview",
               "goesTo": "The yearly overview",
               "text": "See all twelve months of 2027 on one page."
             },
             {
-              "x": 71.1,
-              "y": 43.3,
+              "x": 71.6,
+              "y": 43.4,
               "label": "Monthly review, Jan to Dec",
               "goesTo": "That month's reflection page",
               "text": "Tap a month to open its reflection page."
             },
             {
-              "x": 88.3,
+              "x": 88.5,
               "y": 58.8,
               "label": "Notebooks 1 to 3",
               "goesTo": "That notebook",
               "text": "Three notebooks for anything that does not belong to a date."
             },
             {
-              "x": 87.2,
-              "y": 71.6,
-              "label": "Split note, Dotted and Grid",
+              "x": 86.0,
+              "y": 66.5,
+              "label": "Split note, Dotted and Grid templates",
               "goesTo": "That template",
               "text": "Extra notebook templates, ready to duplicate when you need more pages."
             },
@@ -218,7 +233,7 @@
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Tap a tab to jump straight to that month."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             }
           ],
           "tips": [
@@ -242,11 +257,11 @@
           "about": "All of 2027 at a glance, and the fastest way to any day.",
           "links": [
             {
-              "x": 13.0,
-              "y": 6.9,
-              "label": "2027",
+              "x": 15.8,
+              "y": 4.3,
+              "label": "YEARLY OVERVIEW",
               "goesTo": "The Index",
-              "text": "Tap the year to go back to the index."
+              "text": "Tap the page title to go back to the index."
             },
             {
               "x": 50.2,
@@ -257,7 +272,7 @@
             },
             {
               "x": 36.1,
-              "y": 25.3,
+              "y": 20.8,
               "label": "Week numbers",
               "goesTo": "That week's page",
               "text": "The small W numbers beside each row open that week."
@@ -270,18 +285,25 @@
               "text": "Tap any date to open its daily page."
             },
             {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Tap a tab to jump straight to that month."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
               "x": 88.1,
               "y": 98.1,
               "label": "Lilac Desk logo",
               "goesTo": "The cover",
-              "text": "Closes the planner and takes you back to the cover."
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -300,46 +322,53 @@
           "about": "Your monthly calendar, with important dates and notes.",
           "links": [
             {
-              "x": 18.5,
+              "x": 10.8,
               "y": 4.3,
-              "label": "Month name and year",
+              "label": "Month name",
               "goesTo": "The yearly overview",
-              "text": "Both the month name and the year take you to the yearly overview."
+              "text": "The month name at the top takes you back to the yearly overview."
             },
             {
-              "x": 4.1,
+              "x": 7.5,
+              "y": 6.9,
+              "label": "2027",
+              "goesTo": "The yearly overview",
+              "text": "So does the year underneath it."
+            },
+            {
+              "x": 4.5,
               "y": 18.0,
-              "label": "W1 to W5",
+              "label": "W numbers",
               "goesTo": "That week's page",
-              "text": "The week numbers on the left open each week."
+              "text": "The W number at the start of each row opens that week."
             },
             {
-              "x": 28.2,
-              "y": 24.3,
+              "x": 28.7,
+              "y": 24.0,
               "label": "Every date",
               "goesTo": "That day's page",
-              "text": "Tap a date to open its daily page."
+              "text": "Tap any date to open its daily page."
             },
             {
               "x": 98.6,
               "y": 2.9,
               "label": "Menu icon",
               "goesTo": "The Index",
-              "text": "Back to the index from any page."
+              "text": "The three lines at the top of every page take you back to the index."
             },
             {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Jump to any other month."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
               "x": 88.1,
               "y": 98.1,
               "label": "Lilac Desk logo",
               "goesTo": "The cover",
-              "text": "Closes the planner and takes you back to the cover."
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -363,32 +392,39 @@
           "about": "A place for honesty and renewal at the end of each month.",
           "links": [
             {
-              "x": 47.6,
-              "y": 6.9,
-              "label": "Jan to Dec, along the top",
+              "x": 17.9,
+              "y": 4.3,
+              "label": "Page title",
+              "goesTo": "That month's calendar",
+              "text": "The title takes you back to the month this reflection belongs to."
+            },
+            {
+              "x": 25.0,
+              "y": 6.8,
+              "label": "Jan to Dec, under the title",
               "goesTo": "That month's reflection",
-              "text": "Move between reflection pages without going back to the index."
+              "text": "Jump to any other month's reflection."
             },
             {
               "x": 98.6,
               "y": 2.9,
               "label": "Menu icon",
               "goesTo": "The Index",
-              "text": "Back to the index from any page."
+              "text": "The three lines at the top of every page take you back to the index."
             },
             {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Jump to any month's calendar."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
               "x": 88.1,
               "y": 98.1,
               "label": "Lilac Desk logo",
               "goesTo": "The cover",
-              "text": "Closes the planner and takes you back to the cover."
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -404,49 +440,56 @@
           "name": "Week",
           "group": "weekly",
           "image": "images/the-archive/week.jpg",
-          "about": "Your weekly overview, with habits, tasks and notes.",
+          "about": "Your weekly overview, with each day, habits, weekly tasks and notes.",
           "links": [
             {
-              "x": 29.5,
-              "y": 4.2,
+              "x": 15.8,
+              "y": 4.3,
               "label": "WEEKLY OVERVIEW",
               "goesTo": "The yearly overview",
               "text": "The page title takes you to the yearly overview."
             },
             {
-              "x": 37.0,
-              "y": 7.0,
+              "x": 18.1,
+              "y": 6.9,
               "label": "Week of …",
               "goesTo": "That month's calendar",
-              "text": "The dates under the title open the month this week belongs to."
+              "text": "The dates under the title take you to the month."
             },
             {
-              "x": 10.0,
-              "y": 11.9,
+              "x": 83.9,
+              "y": 8.2,
+              "label": "Numbered circles",
+              "goesTo": "Each week in the month",
+              "text": "The circles at the top right are the month's weeks. Tap one to move week to week."
+            },
+            {
+              "x": 12.4,
+              "y": 12.0,
               "label": "Each day name",
               "goesTo": "That day's page",
-              "text": "Tap a day, like 4, monday, to open its daily page."
+              "text": "Tap a day's date and name to open its daily page."
             },
             {
-              "x": 83.3,
-              "y": 8.8,
-              "label": "Circles 1 to 5",
-              "goesTo": "Each week in the month",
-              "text": "Move between the weeks of this month."
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
             },
             {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Jump to any month."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
               "x": 88.1,
               "y": 98.1,
               "label": "Lilac Desk logo",
               "goesTo": "The cover",
-              "text": "Closes the planner and takes you back to the cover."
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -470,46 +513,53 @@
           "about": "Your daily schedule, top priorities, tasks and notes.",
           "links": [
             {
-              "x": 29.5,
-              "y": 4.2,
+              "x": 15.2,
+              "y": 4.3,
               "label": "DAILY OVERVIEW",
               "goesTo": "The yearly overview",
               "text": "The page title takes you to the yearly overview."
             },
             {
-              "x": 19.5,
-              "y": 7.0,
+              "x": 11.8,
+              "y": 6.9,
               "label": "The date",
               "goesTo": "That month's calendar",
-              "text": "The date under the title opens its month."
+              "text": "The date under the title takes you to the month."
             },
             {
               "x": 83.8,
-              "y": 8.8,
+              "y": 8.7,
               "label": "view this week",
               "goesTo": "This day's week",
-              "text": "Jump to the weekly page this day belongs to."
+              "text": "Opens the weekly page this day belongs to."
             },
             {
-              "x": 90.9,
-              "y": 8.8,
+              "x": 90.8,
+              "y": 8.7,
               "label": "Small icon",
               "goesTo": "This month's reflection",
-              "text": "Opens the reflection page for the current month."
+              "text": "The small icon beside it opens the month's reflection page."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
             },
             {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Jump to any month."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
               "x": 88.1,
               "y": 98.1,
               "label": "Lilac Desk logo",
               "goesTo": "The cover",
-              "text": "Closes the planner and takes you back to the cover."
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -528,32 +578,32 @@
           "about": "Lined pages for notes, ideas and anything without a date.",
           "links": [
             {
-              "x": 21.0,
+              "x": 11.9,
               "y": 4.3,
               "label": "NOTEBOOK",
               "goesTo": "The Index",
-              "text": "The title takes you back to the index."
+              "text": "The page title takes you back to the index."
             },
             {
               "x": 98.6,
               "y": 2.9,
               "label": "Menu icon",
               "goesTo": "The Index",
-              "text": "Back to the index from any page."
+              "text": "The three lines at the top of every page take you back to the index."
             },
             {
               "x": 98.5,
               "y": 10.8,
               "label": "Month tabs, Jan to Dec",
               "goesTo": "That month's calendar",
-              "text": "Jump to any month."
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
             },
             {
               "x": 88.1,
               "y": 98.1,
               "label": "Lilac Desk logo",
               "goesTo": "The cover",
-              "text": "Closes the planner and takes you back to the cover."
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
             }
           ],
           "tips": [
@@ -578,8 +628,503 @@
       "hidden": false,
       "image": "images/hero.jpg",
       "description": "The Archive without printed dates, so you can start any month you like.",
-      "pageGroups": [],
-      "pages": []
+      "pageGroups": [
+        {
+          "id": "start",
+          "name": "Start"
+        },
+        {
+          "id": "year",
+          "name": "The year"
+        },
+        {
+          "id": "monthly",
+          "name": "Monthly"
+        },
+        {
+          "id": "weekly",
+          "name": "Weekly & daily"
+        },
+        {
+          "id": "notes",
+          "name": "Notebooks"
+        }
+      ],
+      "pages": [
+        {
+          "id": "cover",
+          "name": "Cover",
+          "group": "start",
+          "image": "images/the-archive-undated/cover.jpg",
+          "about": "Where your planner opens, and where the logo on every page brings you back to.",
+          "links": [],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Getting in",
+              "text": "Swipe to the next page, or tap the three lines on any page to reach the index."
+            }
+          ]
+        },
+        {
+          "id": "info",
+          "name": "Archive info",
+          "group": "start",
+          "image": "images/the-archive-undated/info.jpg",
+          "about": "Write your name in, and find my contact details and socials.",
+          "links": [
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 40.3,
+              "y": 90.6,
+              "label": "support@lilacdesk.com",
+              "goesTo": "A new email to me",
+              "text": "Opens an email to support@lilacdesk.com, for setup help or questions."
+            },
+            {
+              "x": 22.1,
+              "y": 95.3,
+              "label": "lilacdesk.com",
+              "goesTo": "The Lilac Desk shop",
+              "text": "Opens lilacdesk.com in your browser."
+            },
+            {
+              "x": 44.5,
+              "y": 95.0,
+              "label": "Social buttons",
+              "goesTo": "My Pinterest, TikTok, Instagram and YouTube",
+              "text": "Each button opens that profile, so you can share your setup with #mylilacdesk."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Make it yours",
+              "text": "Write your name on the line under This planner belongs to."
+            }
+          ]
+        },
+        {
+          "id": "index",
+          "name": "Index",
+          "group": "start",
+          "image": "images/the-archive-undated/index.jpg",
+          "about": "Your home base. Everything in the planner is one tap from here.",
+          "links": [
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "This page, the Index",
+              "text": "The three lines at the top of every page bring you back here."
+            },
+            {
+              "x": 87.3,
+              "y": 30.5,
+              "label": "yearly overview",
+              "goesTo": "The yearly overview",
+              "text": "See all twelve months on one page."
+            },
+            {
+              "x": 71.6,
+              "y": 43.4,
+              "label": "Monthly review, Jan to Dec",
+              "goesTo": "That month's reflection page",
+              "text": "Tap a month to open its reflection page."
+            },
+            {
+              "x": 88.5,
+              "y": 58.9,
+              "label": "Notebooks 1 to 3",
+              "goesTo": "That notebook",
+              "text": "Three notebooks for anything that does not belong to a date."
+            },
+            {
+              "x": 86.0,
+              "y": 66.6,
+              "label": "Split note, Dotted and Grid templates",
+              "goesTo": "That template",
+              "text": "Extra notebook templates, ready to duplicate when you need more pages."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Lost?",
+              "text": "Tap the three lines at the top right of any page and you are back here."
+            },
+            {
+              "icon": "pen",
+              "title": "The inbox",
+              "text": "Use the Inbox at the bottom for quick thoughts you will sort later."
+            }
+          ]
+        },
+        {
+          "id": "yearly",
+          "name": "Yearly overview",
+          "group": "year",
+          "image": "images/the-archive-undated/yearly.jpg",
+          "about": "Twelve blank month grids. Write in your own dates and every square still links to its day.",
+          "links": [
+            {
+              "x": 19.8,
+              "y": 11.5,
+              "label": "Month names",
+              "goesTo": "That month's overview",
+              "text": "Every month name opens that month."
+            },
+            {
+              "x": 5.9,
+              "y": 17.3,
+              "label": "W1 to W6",
+              "goesTo": "That week's page",
+              "text": "The W numbers beside each row open that week."
+            },
+            {
+              "x": 9.7,
+              "y": 17.5,
+              "label": "Every square",
+              "goesTo": "That day's page",
+              "text": "Each square in a month grid opens its daily page, in the same position as on the month overview."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 87.6,
+              "y": 98.1,
+              "label": "lilac desk logo",
+              "goesTo": "The cover",
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Setting your dates",
+              "text": "Write the dates into the squares once, starting on the right weekday. The month overview uses the same layout, so the squares match."
+            }
+          ]
+        },
+        {
+          "id": "month",
+          "name": "Month",
+          "group": "monthly",
+          "image": "images/the-archive-undated/month.jpg",
+          "about": "A blank monthly calendar: six weeks of squares for you to date, plus important dates and notes.",
+          "links": [
+            {
+              "x": 10.8,
+              "y": 4.3,
+              "label": "Month name",
+              "goesTo": "The yearly overview",
+              "text": "The month name at the top takes you back to the yearly overview."
+            },
+            {
+              "x": 4.4,
+              "y": 17.2,
+              "label": "W1 to W6",
+              "goesTo": "That week's page",
+              "text": "The W number at the start of each row opens that week."
+            },
+            {
+              "x": 28.2,
+              "y": 22.3,
+              "label": "Every square",
+              "goesTo": "That day's page",
+              "text": "Tap a square to open its daily page."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 87.6,
+              "y": 98.1,
+              "label": "lilac desk logo",
+              "goesTo": "The cover",
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Write in the dates",
+              "text": "Find the weekday your month starts on and number the squares from there. Squares you do not need stay blank."
+            },
+            {
+              "icon": "link",
+              "title": "Plan the week",
+              "text": "Tap a W number to go from the month straight into that week."
+            }
+          ]
+        },
+        {
+          "id": "reflection",
+          "name": "Monthly reflection",
+          "group": "monthly",
+          "image": "images/the-archive-undated/reflection.jpg",
+          "about": "A place for honesty and renewal at the end of each month.",
+          "links": [
+            {
+              "x": 17.9,
+              "y": 4.3,
+              "label": "Page title",
+              "goesTo": "That month's overview",
+              "text": "The title takes you back to the month this reflection belongs to."
+            },
+            {
+              "x": 25.0,
+              "y": 6.8,
+              "label": "Jan to Dec, under the title",
+              "goesTo": "That month's reflection",
+              "text": "Jump to any other month's reflection."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 87.6,
+              "y": 98.1,
+              "label": "lilac desk logo",
+              "goesTo": "The cover",
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Through the lens",
+              "text": "Drop a favorite photo from the month into the Through the lens box."
+            }
+          ]
+        },
+        {
+          "id": "week",
+          "name": "Week",
+          "group": "weekly",
+          "image": "images/the-archive-undated/week.jpg",
+          "about": "Your weekly overview, with seven day boxes, habits, weekly tasks and notes.",
+          "links": [
+            {
+              "x": 11.1,
+              "y": 4.3,
+              "label": "Month name",
+              "goesTo": "The yearly overview",
+              "text": "The month name at the top takes you to the yearly overview."
+            },
+            {
+              "x": 13.1,
+              "y": 6.9,
+              "label": "weekly overview",
+              "goesTo": "That month's overview",
+              "text": "The line under it takes you to the month."
+            },
+            {
+              "x": 82.2,
+              "y": 8.2,
+              "label": "Circles 1 to 6",
+              "goesTo": "Each week in the month",
+              "text": "The circles at the top right are the month's six weeks. Tap one to move week to week."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 87.6,
+              "y": 98.1,
+              "label": "lilac desk logo",
+              "goesTo": "The cover",
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Date your week",
+              "text": "Write the dates beside each day box when you start the week."
+            },
+            {
+              "icon": "pen",
+              "title": "Habits",
+              "text": "Track up to five habits in the grid, one row each."
+            }
+          ]
+        },
+        {
+          "id": "day",
+          "name": "Day",
+          "group": "weekly",
+          "image": "images/the-archive-undated/day.jpg",
+          "about": "Your daily schedule, top priorities, tasks and notes. Each week has seven daily pages, Monday to Sunday.",
+          "links": [
+            {
+              "x": 10.4,
+              "y": 4.3,
+              "label": "Month name",
+              "goesTo": "The yearly overview",
+              "text": "The month name at the top takes you to the yearly overview."
+            },
+            {
+              "x": 12.0,
+              "y": 6.9,
+              "label": "Today's date line",
+              "goesTo": "That month's overview",
+              "text": "The date line under it takes you to the month."
+            },
+            {
+              "x": 78.2,
+              "y": 8.0,
+              "label": "Circles 1 to 6",
+              "goesTo": "That week's page",
+              "text": "The circles are the month's weeks. Tap the one this day belongs to."
+            },
+            {
+              "x": 90.5,
+              "y": 8.4,
+              "label": "Small icon",
+              "goesTo": "This month's reflection",
+              "text": "The small icon at the end opens the month's reflection page."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 87.6,
+              "y": 98.1,
+              "label": "lilac desk logo",
+              "goesTo": "The cover",
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Top priorities",
+              "text": "Pick three. Don't forget to prioritize yourself."
+            }
+          ]
+        },
+        {
+          "id": "notebook",
+          "name": "Notebook",
+          "group": "notes",
+          "image": "images/the-archive-undated/notebook.jpg",
+          "about": "Lined pages for notes, ideas and anything without a date.",
+          "links": [
+            {
+              "x": 11.9,
+              "y": 4.3,
+              "label": "NOTEBOOK",
+              "goesTo": "The Index",
+              "text": "The page title takes you back to the index."
+            },
+            {
+              "x": 98.6,
+              "y": 2.9,
+              "label": "Menu icon",
+              "goesTo": "The Index",
+              "text": "The three lines at the top of every page take you back to the index."
+            },
+            {
+              "x": 98.5,
+              "y": 10.8,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's overview",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month."
+            },
+            {
+              "x": 87.6,
+              "y": 98.1,
+              "label": "lilac desk logo",
+              "goesTo": "The cover",
+              "text": "The logo at the bottom of the page closes the planner and takes you back to the cover."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Need more pages?",
+              "text": "Duplicate a notebook page in your app whenever you run out."
+            }
+          ]
+        }
+      ]
     },
     {
       "handle": "the-elegance-hour",
