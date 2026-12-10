@@ -93,9 +93,12 @@
   }
   function deviceName() { return (D.devices.filter(function (d) { return d.id === state.device; })[0] || {}).name || 'iPad'; }
   function appName() { return (D.apps.filter(function (a) { return a.id === state.app; })[0] || {}).name || 'GoodNotes'; }
+  // setup steps can differ per product (a product's own "setup" list wins over the shared one)
+  function SETUP() { return (state.product && state.product.setup) || D.setup; }
   function guide(id) { return D.guides.filter(function (g) { return g.id === id; })[0]; }
+  function forProduct(g) { return !g.products || (state.product && g.products.indexOf(state.product.handle) > -1); }
   function nextStep() {
-    for (var i = 0; i < D.setup.length; i++) if (state.done.indexOf(D.setup[i]) < 0) return D.setup[i];
+    for (var i = 0; i < SETUP().length; i++) if (state.done.indexOf(SETUP()[i]) < 0) return SETUP()[i];
     return null;
   }
   function markDone(id) {
@@ -123,8 +126,8 @@
 
   function chrome(page) {
     // Setup steps live on guide.html, so highlight Getting started for them
-    if (page === 'guide') { var gid = qs('g'); if (!gid || D.setup.indexOf(gid) > -1) page = 'start'; }
-    var startHref = 'guide.html?g=' + (nextStep() || D.setup[0]);
+    if (page === 'guide') { var gid = qs('g'); if (!gid || SETUP().indexOf(gid) > -1) page = 'start'; }
+    var startHref = 'guide.html?g=' + (nextStep() || SETUP()[0]);
     var href = function (h, k) { return link(k === 'start' ? startHref : h); };
     var side = '<aside class="sb"><div class="sbin"><a href="' + link('index.html') + '" aria-label="The Handbook home"><img class="logo" src="images/logo-white.png" alt="Lilac Desk"></a><div class="tag">THE HANDBOOK</div>' +
       '<nav aria-label="Handbook"><div class="gl">GUIDE</div>' +
@@ -178,6 +181,54 @@
     if (src) return '<div class="clip"><video src="' + esc(src) + '" controls playsinline preload="metadata"></video></div>';
     return '<div class="clip"><span class="play" style="' + (big ? '' : 'width:52px;height:52px') + '">' + ic('play', 22, 1.4) + '</span><span class="cap" style="font-size:10px;text-align:center;padding:0 16px">Clip coming soon' + (note ? ': ' + esc(note) : '') + '</span></div>';
   }
+  // Swipeable full-page carousel: each slide is a whole planner page with numbered markers on its links
+  function carousel(slides, title) {
+    var s = slides.map(function (sl, si) {
+      var dots = sl.links.map(function (l, i) { return '<button class="dot" data-s="' + si + '" data-i="' + i + '" style="left:' + l.x + '%;top:' + l.y + '%" aria-label="' + (i + 1) + ': ' + esc(l.label) + '">' + (i + 1) + '</button>'; }).join('');
+      var notes = sl.links.map(function (l, i) { return '<li data-s="' + si + '" data-i="' + i + '"><span class="nn">' + (i + 1) + '</span><span><b>' + esc(l.label) + '</b> ' + esc(l.text) + '</span></li>'; }).join('');
+      return '<figure class="car-s" aria-roledescription="slide" aria-label="' + (si + 1) + ' of ' + slides.length + '"><div><div class="car-pg"><a href="' + esc(sl.src) + '" target="_blank" rel="noopener" aria-label="Open the full page"><img src="' + esc(sl.src) + '" alt="' + esc(sl.title) + '" loading="lazy"></a>' + dots + '</div><a class="cap car-z" href="' + esc(sl.src) + '" target="_blank" rel="noopener">OPEN FULL SIZE</a></div>' +
+        '<figcaption><span class="cap" style="font-size:10px">PAGE ' + (si + 1) + ' OF ' + slides.length + '</span><div class="ser car-t">' + esc(sl.title) + '</div><p class="bd" style="margin:6px 0 0">' + esc(sl.about) + '</p><ol class="car-n">' + notes + '</ol></figcaption></figure>';
+    }).join('');
+    return '<section class="card car" aria-roledescription="carousel" aria-label="' + esc(title || 'Where the shortcuts are') + '"><div class="car-h"><span class="lb">// ' + esc((title || 'Where the shortcuts are').toUpperCase()) + '</span><span class="car-c"><button class="rb" data-car="-1" aria-label="Previous page">' + ic('back', 16) + '</button><span class="cap car-k" style="font-size:10px">1 / ' + slides.length + '</span><button class="rb" data-car="1" aria-label="Next page">' + ic('chev', 16) + '</button></span></div>' +
+      '<div class="car-tr" tabindex="0">' + s + '</div><div class="car-d">' + slides.map(function (x, i) { return '<button data-go="' + i + '" aria-label="Page ' + (i + 1) + '"' + (i ? '' : ' class="on"') + '></button>'; }).join('') + '</div></section>';
+  }
+  function wireCarousel() {
+    var tr = $('.car-tr'); if (!tr) return;
+    var n = tr.children.length, k = $('.car-k'), dots = document.querySelectorAll('.car-d button');
+    function at() { return Math.round(tr.scrollLeft / tr.clientWidth); }
+    function go(i) { i = Math.max(0, Math.min(n - 1, i)); tr.scrollTo({ left: i * tr.clientWidth, behavior: 'smooth' }); }
+    function upd() { var i = at(); k.textContent = (i + 1) + ' / ' + n; dots.forEach(function (d, j) { d.classList.toggle('on', j === i); }); }
+    tr.addEventListener('scroll', function () { clearTimeout(tr._t); tr._t = setTimeout(upd, 60); });
+    document.querySelectorAll('[data-car]').forEach(function (b) { b.addEventListener('click', function () { go(at() + +b.getAttribute('data-car')); }); });
+    dots.forEach(function (d) { d.addEventListener('click', function () { go(+d.getAttribute('data-go')); }); });
+    tr.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') go(at() + 1); if (e.key === 'ArrowLeft') go(at() - 1); });
+    document.querySelectorAll('.car .dot, .car-n li').forEach(function (el) {
+      el.addEventListener('click', function () {
+        var s = el.getAttribute('data-s'), i = el.getAttribute('data-i');
+        document.querySelectorAll('.car [data-s="' + s + '"]').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-i') === i); });
+      });
+    });
+  }
+  // Steps that change by device: say so, and let them switch right here
+  var VALID = { ipad: ['goodnotes', 'notability', 'other'], samsung: ['goodnotes', 'samsungnotes', 'other'], android: ['goodnotes', 'other'], computer: ['goodnotes', 'notability', 'other'] };
+  function devicePicker() {
+    var okApps = VALID[state.device] || D.apps.map(function (a) { return a.id; });
+    var pill = function (k, x, on) { return '<button class="opt" data-' + k + '="' + x.id + '" aria-pressed="' + on + '">' + esc(x.name) + '</button>'; };
+    return '<section class="card devp"><div class="devp-h"><span class="eico">' + ic('tablet', 18) + '</span><div><div class="ser" style="font-size:18px;color:var(--ink-dark)">These steps depend on your device and app.</div>' +
+      '<p class="bd" style="margin:4px 0 0">Make sure yours are picked below, or the steps may not match your screen. You are seeing <b>' + esc(deviceName()) + ' + ' + esc(appName()) + '</b>.</p></div></div>' +
+      '<div class="devp-r"><span class="cap" style="font-size:10px">DEVICE</span><span class="opts">' + D.devices.map(function (x) { return pill('dv', x, x.id === state.device); }).join('') + '</span></div>' +
+      '<div class="devp-r"><span class="cap" style="font-size:10px">APP</span><span class="opts">' + D.apps.filter(function (a) { return okApps.indexOf(a.id) > -1; }).map(function (x) { return pill('ap', x, x.id === state.app); }).join('') + '</span></div></section>';
+  }
+  function wirePicker() {
+    document.querySelectorAll('.devp [data-dv], .devp [data-ap]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var dv = b.getAttribute('data-dv') || state.device, ap = b.getAttribute('data-ap') || state.app;
+        if ((VALID[dv] || []).indexOf(ap) < 0) ap = VALID[dv][0];
+        store('device', { device: dv, app: ap }); track('device-picked', { device: dv, app: ap });
+        state.device = dv; state.app = ap; pages.guide(); window.scrollTo(0, ($('.devp') || {}).offsetTop - 80 || 0);
+      });
+    });
+  }
   // Big "open the page map" card on the Learn the links step
   function mapCard(p) {
     if (p && !p.pages.length) return '';
@@ -193,7 +244,7 @@
   /* ---------- search ---------- */
   function searchIndex() {
     var out = [];
-    D.guides.forEach(function (g) {
+    D.guides.filter(forProduct).forEach(function (g) {
       var steps = Object.keys(g.steps).map(function (k) { return g.steps[k].join(' '); }).join(' ');
       out.push({ k: 'Guide', t: g.title, href: 'guide.html?g=' + g.id, text: g.title + ' ' + g.intro + ' ' + strip(steps) + ' ' + g.tip });
     });
@@ -245,9 +296,9 @@
   pages.home = function () {
     var c = $('#content');
     if (!state.product) { c.innerHTML = '<div class="wrap">' + topbar('<div class="ctx cap"><span class="cur">THE HANDBOOK</span></div>') + chooser() + '</div>'; return; }
-    var p = state.product, nx = nextStep(), done = state.done.length, n = D.setup.length;
+    var p = state.product, nx = nextStep(), done = state.done.length, n = SETUP().length;
     var ng = nx ? guide(nx) : null;
-    var bar = D.setup.map(function (id) { return '<span class="' + (state.done.indexOf(id) > -1 ? 'd' : '') + '"></span>'; }).join('');
+    var bar = SETUP().map(function (id) { return '<span class="' + (state.done.indexOf(id) > -1 ? 'd' : '') + '"></span>'; }).join('');
     var ess = D.essentials.map(function (id) { return id === 'dates' && p.version !== 'undated' ? 'duplicate' : id; });
     var essHtml = ess.map(function (id, i) {
       var g = id === 'fix' ? { card: 'Fix a problem', cardText: 'Links not opening? Start here.', icon: 'fix' } : guide(id);
@@ -264,7 +315,7 @@
       '<p class="bd" style="margin:0;max-width:440px">Five short steps take you from download to your first planned week. Pick up where you left off any time.</p>' +
       '<div style="margin-top:28px;max-width:420px"><div style="display:flex;justify-content:space-between;gap:12px"><span class="cap">YOUR SETUP</span><span class="cap">' + done + ' OF ' + n + ' DONE</span></div><div class="bar" style="margin-top:10px">' + bar + '</div>' +
       '<div style="margin-top:12px;font-size:13.5px;color:var(--body)">' + (ng ? 'Up next: <span class="ser" style="font-size:15px;color:var(--ink-dark)">' + esc(ng.title) + '</span> <span class="cap" style="white-space:nowrap">&nbsp;· ' + ng.minutes + ' MIN</span>' : 'All set. <span class="ser" style="font-size:15px;color:var(--ink-dark)">Happy planning.</span>') + '</div></div>' +
-      '<div class="acts" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:26px"><a class="pill" href="' + link('guide.html?g=' + (nx || D.setup[0])) + '">' + (nx ? (done ? 'CONTINUE SETUP' : 'START SETUP') : 'REVIEW SETUP') + '</a>' +
+      '<div class="acts" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:26px"><a class="pill" href="' + link('guide.html?g=' + (nx || SETUP()[0])) + '">' + (nx ? (done ? 'CONTINUE SETUP' : 'START SETUP') : 'REVIEW SETUP') + '</a>' +
       '<div class="skip" style="display:flex;flex-direction:column;align-items:flex-start;gap:6px"><span class="cap">ALREADY KNOW THIS?</span><a class="ul" href="' + link('planner.html') + '">SKIP AHEAD</a></div></div></div>' +
       '<div class="img" style="background-image:url(' + esc(p.image) + ')" role="img" aria-label="' + esc(p.name) + ' on an iPad"></div></section>' +
       '<div class="esswrap"><section class="sec"><div class="sech"><span class="lb">// THE ESSENTIALS</span><a class="ul" href="' + link('apps.html') + '">VIEW ALL</a></div><div class="ess">' + essHtml + '</div></section></div>' +
@@ -275,28 +326,30 @@
   };
 
   pages.start = pages.guide = function () {
-    var id = qs('g') || nextStep() || D.setup[0], g = guide(id) || guide(D.setup[0]);
-    var c = $('#content'), si = D.setup.indexOf(g.id), isStep = si > -1, p = state.product;
-    var steps = (g.steps[state.app] || g.steps['default']).slice();
+    var id = qs('g') || nextStep() || SETUP()[0], g = guide(id) || guide(SETUP()[0]);
+    var c = $('#content'), si = SETUP().indexOf(g.id), isStep = si > -1, p = state.product;
+    var steps = (g.steps[state.app + '@' + state.device] || g.steps[state.app] || g.steps['@' + state.device] || g.steps['default']).slice();
     // undated planners get the dating step just before the last step (No copying pages needed)
     if (g.id === 'basics' && p && p.version === 'undated' && g.undatedSteps) steps.splice.apply(steps, [steps.length - 1, 0].concat(g.undatedSteps));
     var stepRow = '';
     if (isStep) {
-      stepRow = '<section style="margin-top:34px;max-width:880px"><div style="display:flex;justify-content:space-between;gap:12px"><span class="cap">YOUR SETUP</span><span class="cap">' + state.done.length + ' OF ' + D.setup.length + ' DONE</span></div><div class="steps">' +
-        D.setup.map(function (sid, i) {
+      stepRow = '<section style="margin-top:34px;max-width:880px"><div style="display:flex;justify-content:space-between;gap:12px"><span class="cap">YOUR SETUP</span><span class="cap">' + state.done.length + ' OF ' + SETUP().length + ' DONE</span></div><div class="steps">' +
+        SETUP().map(function (sid, i) {
           var cls = sid === g.id ? 'cur' : (state.done.indexOf(sid) > -1 ? 'dn' : '');
           var chk = cls === 'dn' ? ' <span style="display:inline-flex;vertical-align:-2px">' + ic('check', 12, 1.6) + '</span>' : '';
           return '<a class="' + cls + '" href="' + link('guide.html?g=' + sid) + '"' + (sid === g.id ? ' aria-current="step"' : '') + '><span class="b"></span><span class="t">' + pad(i + 1) + '&nbsp; ' + esc(guide(sid).short) + chk + '</span></a>';
         }).join('') + '</div></section>';
     }
-    var prev = isStep && si > 0 ? guide(D.setup[si - 1]) : null;
-    var next = isStep && si < D.setup.length - 1 ? guide(D.setup[si + 1]) : null;
-    var related = D.guides.filter(function (x) { return x.id !== g.id && !(D.setup.indexOf(x.id) > -1 && isStep) && (x.id !== 'dates' || (p && p.version === 'undated')); }).slice(0, 3);
+    var prev = isStep && si > 0 ? guide(SETUP()[si - 1]) : null;
+    var next = isStep && si < SETUP().length - 1 ? guide(SETUP()[si + 1]) : null;
+    var related = D.guides.filter(function (x) { return forProduct(x) && x.id !== g.id && !(SETUP().indexOf(x.id) > -1 && isStep) && (x.id !== 'dates' || (p && p.version === 'undated')); }).slice(0, 3);
     c.innerHTML = '<div class="wrap">' + crumb(isStep ? 'Getting started' : 'Guides') +
-      '<section class="ph"><div class="lb">// ' + (isStep ? 'GETTING STARTED &nbsp;·&nbsp; STEP ' + (si + 1) + ' OF ' + D.setup.length : 'GUIDE') + '</div><h1>' + g.headline + '</h1><p class="bd">' + esc(g.intro) + '</p></section>' + stepRow +
+      '<section class="ph"><div class="lb">// ' + (isStep ? 'GETTING STARTED &nbsp;·&nbsp; STEP ' + (si + 1) + ' OF ' + SETUP().length : 'GUIDE') + '</div><h1>' + g.headline + '</h1><p class="bd">' + esc(g.intro) + '</p></section>' + stepRow +
       '<section class="gl2"><div>' +
       (g.clip ? '<div class="card" style="padding:14px">' + clipBox(g.clip, g.clipNote, true) + '</div>' : '') +
-      '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-top:' + (g.clip ? '40px' : '0') + ';margin-bottom:6px"><span class="lb">// HOW TO DO IT</span><span class="cap" style="font-size:10px">SHOWING: ' + esc((deviceName() + ' + ' + appName()).toUpperCase()) + ' &nbsp;<a class="ul bg" style="font-size:10px;padding-bottom:2px" href="' + link('apps.html') + '">CHANGE</a></span></div>' +
+      (g.gallery ? carousel(g.gallery, g.galleryTitle) : '') +
+      (Object.keys(g.steps).length > 1 ? devicePicker() : '') +
+      '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-top:' + (g.clip || g.gallery ? '40px' : '0') + ';margin-bottom:6px"><span class="lb">// HOW TO DO IT</span><span class="cap" style="font-size:10px">SHOWING: ' + esc((deviceName() + ' + ' + appName()).toUpperCase()) + ' &nbsp;<a class="ul bg" style="font-size:10px;padding-bottom:2px" href="' + link('apps.html') + '">CHANGE</a></span></div>' +
       '<div>' + steps.map(function (s, i) { return '<div class="ins"><span class="n">' + pad(i + 1) + '</span><span class="x">' + s + '</span></div>'; }).join('') + '</div>' +
       (g.id === 'links' ? mapCard(p) : '') +
       '<div style="margin-top:28px">' + icard('bulb', 'Good to know', esc(g.tip)) + '</div>' +
@@ -310,6 +363,7 @@
       '<a href="' + link('help.html') + '">Something not working?<span style="color:var(--burgundy);display:flex">' + ic('chev', 15) + '</span></a></div></div>' +
       icard('msg', 'Stuck?', 'Tap Message me and I will help.') +
       '</aside></section></div>';
+    wireCarousel(); wirePicker();
     var btn = $('[data-done]');
     if (btn) btn.addEventListener('click', function () {
       markDone(g.id);
@@ -398,7 +452,7 @@
       }).join('') + '</div></section>';
     }
     function guides() {
-      return D.guides.filter(function (g) { return g.id !== 'dates' || (state.product && state.product.version === 'undated'); }).map(function (g, i) {
+      return D.guides.filter(function (g) { return forProduct(g) && (g.id !== 'dates' || (state.product && state.product.version === 'undated')); }).map(function (g, i) {
         return '<a class="gr" href="' + link('guide.html?g=' + g.id) + '"><span class="num" style="font-size:17px">' + pad(i + 1) + '</span><span class="ser" style="font-size:17px">' + esc(g.title) + '</span><span class="cap" style="font-size:10px">' + g.minutes + ' MIN</span><span style="color:var(--burgundy);display:flex">' + ic('chev', 15) + '</span></a>';
       }).join('');
     }
@@ -493,7 +547,7 @@
       c.innerHTML = '<div class="wrap">' + crumb('Videos') +
         '<section class="ph" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px"><div><div class="lb">// VIDEOS</div><h1>Watch it <i>done.</i></h1><p class="bd">Short clips, under a minute each.</p></div><span class="cap" style="font-size:10px">SHOWING: ' + esc((deviceName() + ' + ' + appName()).toUpperCase()) + ' &nbsp;<a class="ul bg" style="font-size:10px;padding-bottom:2px" href="' + link('apps.html') + '">CHANGE</a></span></section>' +
         (feat ? '<section class="card feat"><div>' + clipBox(feat.src, null, true) + '</div><div style="padding:8px 16px 8px 0"><span class="cap" style="font-size:10px">START HERE · ' + esc(feat.length) + '</span><div class="ser" style="margin-top:10px;font-size:24px;line-height:31px;color:var(--ink-dark)">' + esc(feat.title) + (state.product ? ' with ' + esc(state.product.name) : '') + '</div><p class="bd" style="margin:10px 0 0">The whole setup in one walkthrough: import, links and your first planned week.</p>' +
-          '<a class="pill" style="margin-top:22px" href="' + link('guide.html?g=' + D.setup[0]) + '">' + (feat.src ? 'WATCH THE WALKTHROUGH' : 'READ THE SETUP STEPS') + '</a></div></section>' : '') +
+          '<a class="pill" style="margin-top:22px" href="' + link('guide.html?g=' + SETUP()[0]) + '">' + (feat.src ? 'WATCH THE WALKTHROUGH' : 'READ THE SETUP STEPS') + '</a></div></section>' : '') +
         '<nav class="vt" style="margin-top:48px" aria-label="Video topics">' + topics.map(function (t) { return '<button class="' + (t === topic ? 'on' : '') + '" data-t="' + esc(t) + '" aria-pressed="' + (t === topic) + '">' + esc(t) + '</button>'; }).join('') + '</nav>' +
         '<section class="vgrid">' + grid() + '</section></div>';
       $$('[data-t]').forEach(function (b) { b.addEventListener('click', function () { topic = b.dataset.t; render(); }); });

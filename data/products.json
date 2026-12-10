@@ -64,6 +64,53 @@
   ],
   "products": [
     {
+      "handle": "the-sunday-edit",
+      "aliases": [
+        "the-sunday-edit-2027",
+        "the-sunday-edit-planner",
+        "the-sunday-edit-monday-start",
+        "the-sunday-edit-sunday-start"
+      ],
+      "name": "The Sunday Edit",
+      "edition": "2027 Edition",
+      "type": "planner",
+      "version": "dated",
+      "hidden": true,
+      "image": "images/hero.jpg",
+      "description": "A 2027 planner built around one Sunday a week: yearly, quarterly, monthly, weekly and daily pages, a Sunday edit and a puzzle for every week, and shortcuts to your calendar and apps, all linked together.",
+      "setup": [
+        "save",
+        "import",
+        "links",
+        "shortcuts",
+        "basics",
+        "week"
+      ],
+      "pageGroups": [
+        {
+          "id": "start",
+          "name": "Start"
+        },
+        {
+          "id": "year",
+          "name": "The year"
+        },
+        {
+          "id": "monthly",
+          "name": "Every month"
+        },
+        {
+          "id": "weekly",
+          "name": "Weekly & daily"
+        },
+        {
+          "id": "kept",
+          "name": "Kept all year"
+        }
+      ],
+      "pages": []
+    },
+    {
       "handle": "the-archive",
       "aliases": [
         "the-2026-archive"
@@ -6537,6 +6584,192 @@
         ]
       },
       "tip": "Most link problems come from having the pen tool selected. Switch tools and try again."
+    },
+    {
+      "id": "shortcuts",
+      "products": [
+        "the-sunday-edit"
+      ],
+      "card": "Set up shortcuts",
+      "cardText": "Calendars, reminders and your own apps, one tap away.",
+      "title": "Set up your shortcuts and app links",
+      "short": "Set up shortcuts",
+      "minutes": 5,
+      "icon": "link",
+      "headline": "Set up your <i>shortcuts and app links.</i>",
+      "intro": "The Sunday Edit opens your calendar, reminders and other apps straight from the page. Five minutes now means every shortcut works the first time you need it.",
+      "clip": null,
+      "clipNote": "Setting up the shortcut menu",
+      "steps": {
+        "default": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, switch to your app's reading or hand tool, tap the link, then switch back to write.",
+          "<b>Allow it to open the other app.</b> If you are asked whether to open Calendar, Reminders or another app, tap <b>Open</b>. You are only asked the first time.",
+          "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
+          "<b>Add your own apps to the App links page.</b> If your app can add links, type each app's name in a slot and link it to the app's web address, for example https://open.spotify.com. If it can't, write each app and account in a slot so the page works as your list.",
+          "<b>Test it.</b> Open today's day page, tap <b>Open</b> and then Apple Calendar, and come back to your notes app. If that works, every shortcut will."
+        ],
+        "goodnotes": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, turn on <b>Read-only mode</b> in the toolbar, tap the link, then turn it off to write again.",
+          "<b>Allow it to open the other app.</b> If you are asked whether to open Calendar, Reminders or another app, tap <b>Open</b>. You are only asked the first time.",
+          "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
+          "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
+          "<b>Optional: open any app with Apple Shortcuts.</b> In the Shortcuts app, make a new shortcut with the <b>Open App</b> action, pick the app and name the shortcut, for example Spotify. Then link your text to <b>shortcuts://run-shortcut?name=Spotify</b>. A space in the name becomes %20, so Apple Music is <b>name=Apple%20Music</b>.",
+          "<b>Test it.</b> Open today's day page, tap <b>Open</b> and then Apple Calendar, and come back to GoodNotes. If that works, every shortcut will."
+        ],
+        "goodnotes@samsung": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Turn on Read Only Mode, then tap a shortcut.</b> Or press and hold the link and choose <b>Open Link</b>.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
+          "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
+          "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to GoodNotes. If that works, every Google link will."
+        ],
+        "goodnotes@android": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Turn on Read Only Mode, then tap a shortcut.</b> Or press and hold the link and choose <b>Open Link</b>.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
+          "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
+          "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to GoodNotes. If that works, every Google link will."
+        ],
+        "goodnotes@computer": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Turn on Read Only Mode, then click a shortcut.</b> Or press and hold the link and choose <b>Open Link</b>.",
+          "<b>Use the Google links on a PC.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so on Windows use the Google Calendar links, which open in your browser.",
+          "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
+          "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
+          "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to GoodNotes. If that works, every Google link will."
+        ],
+        "notability": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Tap a shortcut with your finger.</b> A small menu pops up over the link; choose to open it.",
+          "<b>Allow it to open the other app.</b> If you are asked whether to open Calendar, Reminders or another app, tap <b>Open</b>. You are only asked the first time.",
+          "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
+          "<b>Add your own apps to the App links page.</b> Add a text box in a slot and paste the app's web address, for example https://open.spotify.com. Tap the text box and Notability offers to open it. Write the account you use in the Account column.",
+          "<b>Test it.</b> Open today's day page, tap <b>Open</b> and then Apple Calendar, and come back to Notability. If that works, every shortcut will."
+        ],
+        "samsungnotes": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Turn on reading mode before you tap.</b> Tap the book icon at the top, tap the shortcut, then tap the book icon again to write.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
+          "<b>Use the App links page as your app list.</b> Samsung Notes can't add new links, so write each app and its account in a slot and open those apps from your home screen.",
+          "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to Samsung Notes. If that works, every Google link will."
+        ],
+        "@samsung": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, switch to your app's reading mode, tap the link, then switch back to write.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
+          "<b>Add your own apps to the App links page.</b> If your app can add links, link each app's name to its web address. If it can't, write each app and account in a slot so the page works as your list.",
+          "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to your notes app. If that works, every Google link will."
+        ],
+        "@android": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, switch to your app's reading mode, tap the link, then switch back to write.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
+          "<b>Add your own apps to the App links page.</b> If your app can add links, link each app's name to its web address. If it can't, write each app and account in a slot so the page works as your list.",
+          "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to your notes app. If that works, every Google link will."
+        ],
+        "@computer": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Click a shortcut once.</b> If your app draws a mark instead, switch to its reading or hand tool, click the link, then switch back.",
+          "<b>Use the Google links on a computer.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts are made for iPad. On a computer, the Google Calendar links do the same job and open in your browser.",
+          "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
+          "<b>Add your own apps to the App links page.</b> If your app can add links, type each app's name in a slot and link it to the app's web address, for example https://open.spotify.com. If it can't, write each app and account in a slot so the page works as your list.",
+          "<b>Test it.</b> Open today's day page, click Google Calendar in the <b>Open</b> menu, and come back to your planner. If that works, every Google link will."
+        ],
+        "notability@computer": [
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Click a shortcut.</b> A small menu pops up over the link; choose to open it.",
+          "<b>Use the Google links on a computer.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts are made for iPad. On a computer, the Google Calendar links do the same job and open in your browser.",
+          "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
+          "<b>Add your own apps to the App links page.</b> Add a text box in a slot and paste the app's web address, for example https://open.spotify.com. Tap the text box and Notability offers to open it. Write the account you use in the Account column.",
+          "<b>Test it.</b> Open today's day page, click Google Calendar in the <b>Open</b> menu, and come back to Notability. If that works, every Google link will."
+        ]
+      },
+      "tip": "Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so they work on an iPad. On Android tablets the Google Calendar links do the same job, and every page link in the planner works the same everywhere.",
+      "galleryTitle": "Where the shortcuts are",
+      "gallery": [
+        {
+          "src": "images/the-sunday-edit/day.jpg",
+          "title": "Every day page",
+          "about": "Three kinds of shortcut sit on each day: the Open menu, the schedule and the app links button.",
+          "links": [
+            {
+              "x": 80.0,
+              "y": 28.1,
+              "label": "The Open menu",
+              "text": "Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts, one tap each. The calendars open on this exact date."
+            },
+            {
+              "x": 41.9,
+              "y": 21.9,
+              "label": "Google Calendar",
+              "text": "Opens this day in Google Calendar."
+            },
+            {
+              "x": 45.2,
+              "y": 28.0,
+              "label": "The + by each hour",
+              "text": "Starts a Google Calendar event at that hour on this date."
+            },
+            {
+              "x": 90.7,
+              "y": 3.5,
+              "label": "App links button",
+              "text": "The grid icon on every page opens your App links page."
+            }
+          ]
+        },
+        {
+          "src": "images/the-sunday-edit/week.jpg",
+          "title": "Every weekly page",
+          "about": "Each day of the week carries its own pair of calendar shortcuts.",
+          "links": [
+            {
+              "x": 50.7,
+              "y": 19.2,
+              "label": "Apple and Google Calendar",
+              "text": "The two icons on every day open that date: the apple in Apple Calendar on iPad, the G in Google Calendar on any device."
+            },
+            {
+              "x": 57.6,
+              "y": 19.2,
+              "label": "Day page link",
+              "text": "Opens that day’s page, where the Open menu and schedule shortcuts are."
+            }
+          ]
+        },
+        {
+          "src": "images/the-sunday-edit/apps.jpg",
+          "title": "The App links page",
+          "about": "Blank slots for the apps you plan with, grouped by what they are for, plus Lilac Desk links.",
+          "links": [
+            {
+              "x": 6.0,
+              "y": 21.9,
+              "label": "Your app slots",
+              "text": "Write or link your own apps here, one per slot. Step 5 shows how for your app."
+            },
+            {
+              "x": 42.0,
+              "y": 18.9,
+              "label": "Account column",
+              "text": "Note which account each app uses, so you never sign in to the wrong one."
+            },
+            {
+              "x": 71.7,
+              "y": 92.5,
+              "label": "Lilac Desk links",
+              "text": "The shop, the Handbook and an email to me."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "basics",
