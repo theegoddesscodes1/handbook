@@ -77,8 +77,9 @@
   function loadState() {
     var handle = qs('p');
     var visible = D.products.filter(function (p) { return !p.hidden; });
-    // a product is found by its current Shopify handle or any old one listed in "aliases"
-    var find = function (h) { return D.products.filter(function (p) { return !p.hidden && (p.handle === h || (p.aliases || []).indexOf(h) !== -1); })[0]; };
+    // a product is found by its current Shopify handle or any old one listed in "aliases";
+    // "hidden" products stay out of the product list but still open from a direct ?p= link
+    var find = function (h) { return D.products.filter(function (p) { return p.handle === h || (p.aliases || []).indexOf(h) !== -1; })[0]; };
     // one Shopify product can hold several editions (Minimal Plans: dated and undated);
     // the email adds &v=undated and "editions" points to that edition's own entry
     var v = qs('v');
