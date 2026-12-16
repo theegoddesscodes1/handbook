@@ -151,7 +151,7 @@
       return '<a class="' + (on ? 'on' : '') + '" href="' + href(n[2], n[3]) + '"' + (on ? ' aria-current="page"' : '') + '><span class="pi">' + ic(n[0], 20) + '</span>' + n[1].toUpperCase() + '</a>';
     }).join('') + '</nav>';
     var search = '<div class="search" role="dialog" aria-modal="true" aria-label="Search the Handbook"><div class="spanel"><div class="sfield">' + ic('search', 18) + '<input type="search" placeholder="What do you need help with?" aria-label="Search the Handbook" autocomplete="off"><button data-sclose aria-label="Close search">' + ic('close', 18) + '</button></div><div class="sres"></div></div></div>';
-    document.body.innerHTML = '<div class="shell">' + side + '<div class="main">' + mtop + '<div class="content" id="content"></div><footer class="foot wrap"><span class="cap">© ' + new Date().getFullYear() + ' LILAC DESK · THE HANDBOOK</span></footer></div></div>' + tabs + search;
+    document.body.innerHTML = '<div class="shell">' + side + '<div class="main">' + mtop + '<div class="content" id="content"></div>' + (D.site.appComingSoon ? '<div class="band">// Coming soon: the Lilac Desk app.</div>' : '') + '<footer class="foot wrap"><span class="cap">© ' + new Date().getFullYear() + ' LILAC DESK · THE HANDBOOK</span></footer></div></div>' + tabs + search;
     wireSearch();
     loadChat();
   }
@@ -329,9 +329,7 @@
       '<div class="skip" style="display:flex;flex-direction:column;align-items:flex-start;gap:6px"><span class="cap">ALREADY KNOW THIS?</span><a class="ul" href="' + link('planner.html') + '">SKIP AHEAD</a></div></div></div>' +
       '<div class="img" style="background-image:url(' + esc(p.image) + ')" role="img" aria-label="' + esc(p.name) + ' on an iPad"></div></section>' +
       '<div class="esswrap"><section class="sec"><div class="sech"><span class="lb">// THE ESSENTIALS</span><a class="ul" href="' + link('apps.html') + '">VIEW ALL</a></div><div class="ess">' + essHtml + '</div></section></div>' +
-      '<section class="sec qa"><div><div class="lb">// QUICK ANSWERS</div><h2 style="margin-top:14px;font-size:26px;line-height:32px">Questions, <i>answered.</i></h2><p class="bd" style="margin:12px 0 22px">The things people ask most, in one place.</p><a class="ul" href="' + link('faq.html') + '">ALL QUESTIONS</a></div><div>' + faq + '</div></section></div>' +
-      (D.site.appComingSoon ? '<div class="band" style="margin-top:88px">// Coming soon: the Lilac Desk app.</div>' : '');
-    c.classList.add('flush');
+      '<section class="sec qa"><div><div class="lb">// QUICK ANSWERS</div><h2 style="margin-top:14px;font-size:26px;line-height:32px">Questions, <i>answered.</i></h2><p class="bd" style="margin:12px 0 22px">The things people ask most, in one place.</p><a class="ul" href="' + link('faq.html') + '">ALL QUESTIONS</a></div><div>' + faq + '</div></section></div>';
     $$('details').forEach(function (d, i) { d.addEventListener('toggle', function () { if (d.open) track('faq-open', { q: D.faq[i].q }); }); });
   };
 
