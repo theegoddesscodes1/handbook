@@ -75,7 +75,7 @@
       "edition": "2027 Edition",
       "type": "planner",
       "version": "dated",
-      "hidden": true,
+      "hidden": false,
       "image": "images/the-sunday-edit/cover.jpg",
       "description": "A 2027 planner built around one Sunday a week: yearly, quarterly, monthly, weekly and daily pages, a Sunday edit and a puzzle for every week, and shortcuts to your calendar and apps, all linked together.",
       "setup": [
