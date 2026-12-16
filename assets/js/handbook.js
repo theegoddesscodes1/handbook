@@ -322,7 +322,7 @@
     c.innerHTML = '<div class="wrap">' + ctxBar() +
       '<section class="hero"><div><div class="lb">// WELCOME TO YOUR ' + esc(p.name.replace(/^The /, '').toUpperCase()) + '</div>' +
       '<h1 style="margin:16px 0 14px;font-size:34px;line-height:41px">Your first ten minutes, <i>made simple.</i></h1>' +
-      '<p class="bd" style="margin:0;max-width:440px">Five short steps take you from download to your first planned week. Pick up where you left off any time.</p>' +
+      '<p class="bd" style="margin:0;max-width:440px">' + (['Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][SETUP().length - 2] || SETUP().length) + ' short steps take you from download to your first planned week. Pick up where you left off any time.</p>' +
       '<div style="margin-top:28px;max-width:420px"><div style="display:flex;justify-content:space-between;gap:12px"><span class="cap">YOUR SETUP</span><span class="cap">' + done + ' OF ' + n + ' DONE</span></div><div class="bar" style="margin-top:10px">' + bar + '</div>' +
       '<div style="margin-top:12px;font-size:13.5px;color:var(--body)">' + (ng ? 'Up next: <span class="ser" style="font-size:15px;color:var(--ink-dark)">' + esc(ng.title) + '</span> <span class="cap" style="white-space:nowrap">&nbsp;· ' + ng.minutes + ' MIN</span>' : 'All set. <span class="ser" style="font-size:15px;color:var(--ink-dark)">Happy planning.</span>') + '</div></div>' +
       '<div class="acts" style="display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:26px"><a class="pill" href="' + link('guide.html?g=' + (nx || SETUP()[0])) + '">' + (nx ? (done ? 'CONTINUE SETUP' : 'START SETUP') : 'REVIEW SETUP') + '</a>' +
