@@ -1,5 +1,5 @@
 {
-  "_readme": "All Handbook content lives in this one file. Edit text here, save, and push to GitHub. Products with \"hidden\": true are not shown anywhere until you set it to false.",
+  "_readme": "All Handbook content lives in this one file. Edit text here, save, and push to GitHub. Products with \"hidden\": true stay out of the product list until you set it to false; a direct link (?p=handle) still opens them.",
   "site": {
     "name": "The Handbook",
     "contactUrl": "https://lilacdesk.com/pages/contact",
@@ -76,11 +76,12 @@
       "type": "planner",
       "version": "dated",
       "hidden": true,
-      "image": "images/hero.jpg",
+      "image": "images/the-sunday-edit/cover.jpg",
       "description": "A 2027 planner built around one Sunday a week: yearly, quarterly, monthly, weekly and daily pages, a Sunday edit and a puzzle for every week, and shortcuts to your calendar and apps, all linked together.",
       "setup": [
         "save",
         "import",
+        "cover",
         "links",
         "shortcuts",
         "basics",
@@ -108,7 +109,2340 @@
           "name": "Kept all year"
         }
       ],
-      "pages": []
+      "pages": [
+        {
+          "id": "cover",
+          "name": "Cover",
+          "group": "start",
+          "image": "images/the-sunday-edit/cover.jpg",
+          "about": "Where your planner opens. Want a different colour? Seven cover templates come with your planner.",
+          "links": [
+            {
+              "x": 50.0,
+              "y": 9.8,
+              "label": "The Sunday Edit title",
+              "goesTo": "The contents page",
+              "text": "Tap the title to open the contents."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "file",
+              "title": "Change your cover",
+              "text": "Import a cover from the cover templates PDF in front of this page, then delete the old one. The setup guide shows each step."
+            }
+          ]
+        },
+        {
+          "id": "contents",
+          "name": "Contents",
+          "group": "start",
+          "image": "images/the-sunday-edit/contents.jpg",
+          "about": "Everything in the edition, one tap away.",
+          "links": [
+            {
+              "x": 20.6,
+              "y": 13.3,
+              "label": "Inside this edition",
+              "goesTo": "The year at a glance",
+              "text": "Opens the yearly overview."
+            },
+            {
+              "x": 37.1,
+              "y": 32.5,
+              "label": "Quarterly review",
+              "goesTo": "Quarter 1",
+              "text": "Opens the first quarter. Each quarter links to the next."
+            },
+            {
+              "x": 48.7,
+              "y": 32.5,
+              "label": "Year in review",
+              "goesTo": "The year in review",
+              "text": "The last page of the year, for looking back."
+            },
+            {
+              "x": 70.6,
+              "y": 30.5,
+              "label": "Three goals",
+              "goesTo": "Your goals for the year",
+              "text": "Opens the three goals page."
+            },
+            {
+              "x": 81.2,
+              "y": 30.5,
+              "label": "Monthly goals",
+              "goesTo": "January goals",
+              "text": "Opens January's goals. Each month's goals link to the next."
+            },
+            {
+              "x": 10.1,
+              "y": 54.9,
+              "label": "Weekly pages",
+              "goesTo": "Week 1",
+              "text": "Opens the first week."
+            },
+            {
+              "x": 20.9,
+              "y": 54.9,
+              "label": "Sunday edits",
+              "goesTo": "The first Sunday edit",
+              "text": "Opens the first Sunday edit, the weekly reset."
+            },
+            {
+              "x": 40.0,
+              "y": 55.7,
+              "label": "Collections",
+              "goesTo": "The collections page",
+              "text": "Reading, projects, dates, money, the notebook and puzzles."
+            },
+            {
+              "x": 71.1,
+              "y": 56.9,
+              "label": "Puzzle tracker",
+              "goesTo": "Every Sunday puzzle",
+              "text": "The list of all 57 Sunday puzzles."
+            },
+            {
+              "x": 25.6,
+              "y": 69.4,
+              "label": "Notebook styles",
+              "goesTo": "That paper style",
+              "text": "Lined, dot grid, grid, blank, Cornell, two columns, checklist and meetings."
+            },
+            {
+              "x": 5,
+              "y": 87.2,
+              "label": "App links",
+              "goesTo": "App links",
+              "text": "Calendars, shortcuts and help."
+            },
+            {
+              "x": 19.2,
+              "y": 87.2,
+              "label": "The Handbook",
+              "goesTo": "This site",
+              "text": "Opens the Handbook in your browser."
+            },
+            {
+              "x": 13,
+              "y": 89.8,
+              "label": "Support",
+              "goesTo": "A new email to me",
+              "text": "Opens an email to support@lilacdesk.com."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Tap a tab to jump straight to that month."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Lost?",
+              "text": "Tap the Lilac Desk logo at the top of any page to come back here."
+            }
+          ]
+        },
+        {
+          "id": "apps",
+          "name": "App links",
+          "group": "start",
+          "image": "images/the-sunday-edit/apps.jpg",
+          "about": "Your calendars, the Sunday Edit shortcut and help, one tap away.",
+          "links": [
+            {
+              "x": 5.8,
+              "y": 21.8,
+              "label": "Your app slots",
+              "goesTo": "Nothing yet: they're yours to fill",
+              "text": "Write or link the apps you plan with, one per slot. The Set up shortcuts guide shows how in your app."
+            },
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 54,
+              "y": 86.9,
+              "label": "lilacdesk.com",
+              "goesTo": "The Lilac Desk shop",
+              "text": "New releases and free inserts."
+            },
+            {
+              "x": 66,
+              "y": 89.7,
+              "label": "The Handbook",
+              "goesTo": "This site",
+              "text": "Help and how-tos for this planner."
+            },
+            {
+              "x": 78,
+              "y": 92.5,
+              "label": "Sunday Edit shortcut",
+              "goesTo": "The shortcut setup guide",
+              "text": "Opens the guide with the link to add the shortcut."
+            },
+            {
+              "x": 90,
+              "y": 95.3,
+              "label": "Support",
+              "goesTo": "A new email to me",
+              "text": "Opens an email to support@lilacdesk.com."
+            },
+            {
+              "x": 79.5,
+              "y": 11.4,
+              "label": "Review",
+              "goesTo": "The year in review",
+              "text": "The page before."
+            },
+            {
+              "x": 87.7,
+              "y": 11.4,
+              "label": "Thank you",
+              "goesTo": "The last page",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Add the shortcut once",
+              "text": "The Sunday Edit links on every daily page need the shortcut on your iPad. It takes one tap."
+            }
+          ]
+        },
+        {
+          "id": "thanks",
+          "name": "Thank you",
+          "group": "start",
+          "image": "images/the-sunday-edit/thanks.jpg",
+          "about": "The last page, with my shop, socials and support.",
+          "links": [
+            {
+              "x": 7.9,
+              "y": 3.7,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents."
+            },
+            {
+              "x": 48.6,
+              "y": 45.1,
+              "label": "Shop",
+              "goesTo": "lilacdesk.com",
+              "text": "Opens the shop."
+            },
+            {
+              "x": 62,
+              "y": 49.4,
+              "label": "The Handbook",
+              "goesTo": "This site",
+              "text": "Help and how-tos."
+            },
+            {
+              "x": 48.6,
+              "y": 53.6,
+              "label": "Instagram, TikTok, Pinterest",
+              "goesTo": "My profiles",
+              "text": "Share your setup with #mylilacdesk."
+            },
+            {
+              "x": 48.6,
+              "y": 66.4,
+              "label": "Creators",
+              "goesTo": "The creator programme",
+              "text": "Join the Lilac Desk creators."
+            },
+            {
+              "x": 62,
+              "y": 70.6,
+              "label": "Support",
+              "goesTo": "A new email to me",
+              "text": "Opens an email to support@lilacdesk.com."
+            },
+            {
+              "x": 13.9,
+              "y": 87.5,
+              "label": "Shop the planners",
+              "goesTo": "The planner collection",
+              "text": "See the other planners."
+            },
+            {
+              "x": 32.9,
+              "y": 87.5,
+              "label": "Back to contents",
+              "goesTo": "The contents page",
+              "text": "Back to the start."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Share your setup",
+              "text": "Tag #mylilacdesk and I may share it."
+            }
+          ]
+        },
+        {
+          "id": "year",
+          "name": "Year at a glance",
+          "group": "year",
+          "image": "images/the-sunday-edit/year.jpg",
+          "about": "All twelve months on one page. Every month name, week and date is a link.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "The logo at the top left of every page opens the contents. So does the list icon at the top right."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook, with every paper style. The grid icon opens App links: calendars, shortcuts and help."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month's calendar."
+            },
+            {
+              "x": 9.2,
+              "y": 19.0,
+              "label": "Month name",
+              "goesTo": "That month's opener",
+              "text": "Tap a month name to open its opener, the monthly hub."
+            },
+            {
+              "x": 23.0,
+              "y": 18.9,
+              "label": "Month ›",
+              "goesTo": "That month's calendar",
+              "text": "The small Month button next to each name opens the monthly calendar."
+            },
+            {
+              "x": 5.9,
+              "y": 22.7,
+              "label": "W1 to W53",
+              "goesTo": "That week's page",
+              "text": "The week numbers open each week."
+            },
+            {
+              "x": 18.4,
+              "y": 22.7,
+              "label": "Every date",
+              "goesTo": "That day's page",
+              "text": "Tap any date to open its daily page."
+            },
+            {
+              "x": 88.8,
+              "y": 11.4,
+              "label": "Goals",
+              "goesTo": "Your goals for the year",
+              "text": "Opens the three goals page."
+            },
+            {
+              "x": 91.5,
+              "y": 70.2,
+              "label": "All ›",
+              "goesTo": "Birthdays and dates",
+              "text": "Opens the birthdays and dates page."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Fastest route",
+              "text": "Year, then a date, gets you to any day in two taps."
+            },
+            {
+              "icon": "calendar",
+              "title": "Month name or Month ›",
+              "text": "The name opens the opener. The button opens the calendar."
+            }
+          ]
+        },
+        {
+          "id": "goals",
+          "name": "Goals",
+          "group": "year",
+          "image": "images/the-sunday-edit/goals.jpg",
+          "about": "Three goals for the year, with a milestone for each quarter.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 14.9,
+              "y": 28.1,
+              "label": "Q1 to Q4 milestone",
+              "goesTo": "That quarter's page",
+              "text": "Each milestone opens its quarter."
+            },
+            {
+              "x": 82.5,
+              "y": 11.4,
+              "label": "The year",
+              "goesTo": "The year at a glance",
+              "text": "Back to the yearly overview."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Keep it to three",
+              "text": "Three goals you can name from memory beat ten you forget by March."
+            }
+          ]
+        },
+        {
+          "id": "quarter",
+          "name": "Quarter",
+          "group": "year",
+          "image": "images/the-sunday-edit/quarter.jpg",
+          "about": "Three months side by side, with your year goals beside them.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 10.9,
+              "y": 9.3,
+              "label": "Quarter title",
+              "goesTo": "The year at a glance",
+              "text": "Back to the yearly overview."
+            },
+            {
+              "x": 89.4,
+              "y": 11.4,
+              "label": "Q2",
+              "goesTo": "The next quarter",
+              "text": "Moves to the next quarter."
+            },
+            {
+              "x": 6.3,
+              "y": 22.8,
+              "label": "W numbers",
+              "goesTo": "That week's page",
+              "text": "Opens each week."
+            },
+            {
+              "x": 22.9,
+              "y": 22.8,
+              "label": "Every date",
+              "goesTo": "That day's page",
+              "text": "Opens each daily page."
+            },
+            {
+              "x": 58.8,
+              "y": 38.2,
+              "label": "Year goals",
+              "goesTo": "Your goals for the year",
+              "text": "Each goal opens the goals page."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Check in",
+              "text": "At the end of each quarter, open Goals and mark your milestone."
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "name": "Year in review",
+          "group": "year",
+          "image": "images/the-sunday-edit/review.jpg",
+          "about": "The last page of the year, for looking back.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 90.9,
+              "y": 30.6,
+              "label": "Goals ›",
+              "goesTo": "Your goals for the year",
+              "text": "Opens the goals page so you can see how far you came."
+            },
+            {
+              "x": 79.2,
+              "y": 11.4,
+              "label": "Answers 8",
+              "goesTo": "The last answers page",
+              "text": "The page before this one."
+            },
+            {
+              "x": 88.0,
+              "y": 11.4,
+              "label": "App links",
+              "goesTo": "App links",
+              "text": "The page after this one."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Before you start",
+              "text": "Read it once in January. Knowing the questions changes the year."
+            }
+          ]
+        },
+        {
+          "id": "opener",
+          "name": "Month opener",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/opener.jpg",
+          "about": "Your monthly hub. Every page for the month starts here.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "The logo at the top left of every page opens the contents. So does the list icon at the top right."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "The bar follows the page you are on. From 14 January, Week opens week 3 and Month opens January."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook, with every paper style. The grid icon opens App links: calendars, shortcuts and help."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month's calendar."
+            },
+            {
+              "x": 88.0,
+              "y": 15.1,
+              "label": "Calendar",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar."
+            },
+            {
+              "x": 79.3,
+              "y": 15.1,
+              "label": "Previous month",
+              "goesTo": "Last month's calendar",
+              "text": "Moves back a month."
+            },
+            {
+              "x": 10,
+              "y": 45.3,
+              "label": "01 The calendar",
+              "goesTo": "The monthly calendar",
+              "text": "The first line of the month's contents."
+            },
+            {
+              "x": 45,
+              "y": 55.8,
+              "label": "02 to 07",
+              "goesTo": "That page of the month",
+              "text": "Goals, tasks, budget, wellness, reflection and notes. Each line opens its page."
+            },
+            {
+              "x": 62.5,
+              "y": 24.4,
+              "label": "W numbers",
+              "goesTo": "That week's page",
+              "text": "The mini calendar opens each week."
+            },
+            {
+              "x": 82.1,
+              "y": 24.5,
+              "label": "Every date",
+              "goesTo": "That day's page",
+              "text": "And each day."
+            },
+            {
+              "x": 76.7,
+              "y": 54.4,
+              "label": "Sunday puzzles",
+              "goesTo": "That Sunday's puzzle",
+              "text": "One puzzle for each Sunday of the month."
+            },
+            {
+              "x": 91.5,
+              "y": 51.9,
+              "label": "All ›",
+              "goesTo": "The puzzle tracker",
+              "text": "Every puzzle in the year."
+            },
+            {
+              "x": 90.2,
+              "y": 69.3,
+              "label": "All dates ›",
+              "goesTo": "Birthdays and dates",
+              "text": "Opens the full birthdays and dates page."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Your monthly hub",
+              "text": "The book icon at the top of every month, week and day page brings you back here."
+            },
+            {
+              "icon": "calendar",
+              "title": "From the year",
+              "text": "On the year page, tap a month's name to land here."
+            }
+          ]
+        },
+        {
+          "id": "month",
+          "name": "Monthly calendar",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/month.jpg",
+          "about": "The month on one page, with a contents list for the month beside it.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 78.1,
+              "y": 3.5,
+              "label": "Book icon",
+              "goesTo": "This month's opener",
+              "text": "Opens this month's opener, your monthly hub."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 9.9,
+              "y": 11.7,
+              "label": "Month name",
+              "goesTo": "This month's opener",
+              "text": "The big month name opens the opener."
+            },
+            {
+              "x": 79.4,
+              "y": 11.4,
+              "label": "December",
+              "goesTo": "The previous month",
+              "text": "Moves back a month."
+            },
+            {
+              "x": 88.0,
+              "y": 11.4,
+              "label": "February",
+              "goesTo": "The next month",
+              "text": "Moves on a month."
+            },
+            {
+              "x": 6.9,
+              "y": 24.4,
+              "label": "W1 to W5",
+              "goesTo": "That week's page",
+              "text": "Opens each week."
+            },
+            {
+              "x": 62.5,
+              "y": 24.4,
+              "label": "Every date",
+              "goesTo": "That day's page",
+              "text": "Tap a date to open its daily page."
+            },
+            {
+              "x": 52.9,
+              "y": 65.4,
+              "label": "Goals ›",
+              "goesTo": "This month's goals",
+              "text": "Opens the goals page."
+            },
+            {
+              "x": 75.3,
+              "y": 71.9,
+              "label": "This month list",
+              "goesTo": "That page",
+              "text": "Opener, goals, tasks, budget, wellness, reflection, notes and puzzles for the month."
+            },
+            {
+              "x": 75.3,
+              "y": 88.7,
+              "label": "From the edition",
+              "goesTo": "This month's opener",
+              "text": "Opens the opener, where this month's article lives."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Plan the week",
+              "text": "Tap a W number to go from the month straight into that week."
+            }
+          ]
+        },
+        {
+          "id": "month-goals",
+          "name": "Monthly goals",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/month-goals.jpg",
+          "about": "Three goals for the month, with a check for each week.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 13.4,
+              "y": 11.7,
+              "label": "January goals",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar. The small line above it opens the opener."
+            },
+            {
+              "x": 75.4,
+              "y": 11.4,
+              "label": "December goals",
+              "goesTo": "Last month's goals",
+              "text": "Moves back a month."
+            },
+            {
+              "x": 86.7,
+              "y": 11.4,
+              "label": "February goals",
+              "goesTo": "Next month's goals",
+              "text": "Moves on a month."
+            },
+            {
+              "x": 43.0,
+              "y": 19.4,
+              "label": "W1 to W5",
+              "goesTo": "That week's page",
+              "text": "Opens each week."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Small steps",
+              "text": "Write the first step for each goal, not just the goal."
+            }
+          ]
+        },
+        {
+          "id": "tasks",
+          "name": "Monthly tasks",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/tasks.jpg",
+          "about": "Errands, calls and the jobs that never fit on a day.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 13.3,
+              "y": 11.7,
+              "label": "January tasks",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar. The small line above it opens the opener."
+            },
+            {
+              "x": 81.2,
+              "y": 11.4,
+              "label": "Goals",
+              "goesTo": "This month's goals",
+              "text": "The page before."
+            },
+            {
+              "x": 88.5,
+              "y": 11.4,
+              "label": "Budget",
+              "goesTo": "This month's budget",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Move it, don't lose it",
+              "text": "When a task gets a date, write it on that day and tick it off here."
+            }
+          ]
+        },
+        {
+          "id": "budget",
+          "name": "Monthly budget",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/budget.jpg",
+          "about": "Bills, savings and spending for the month.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 14.6,
+              "y": 11.7,
+              "label": "January budget",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar. The small line above it opens the opener."
+            },
+            {
+              "x": 80.4,
+              "y": 11.4,
+              "label": "Tasks",
+              "goesTo": "This month's tasks",
+              "text": "The page before."
+            },
+            {
+              "x": 88.0,
+              "y": 11.4,
+              "label": "Wellness",
+              "goesTo": "This month's wellness page",
+              "text": "The page after."
+            },
+            {
+              "x": 91.0,
+              "y": 18.9,
+              "label": "Year ›",
+              "goesTo": "2027 in money",
+              "text": "Opens the year at a glance for money."
+            },
+            {
+              "x": 5.9,
+              "y": 81.2,
+              "label": "Bill dates",
+              "goesTo": "That day's page",
+              "text": "Each date in the bills list opens its day."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Pay day first",
+              "text": "Fill in bills on the first, then plan spending around what's left."
+            }
+          ]
+        },
+        {
+          "id": "wellness",
+          "name": "Wellness",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/wellness.jpg",
+          "about": "Habits, sleep and movement for the month.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 15.4,
+              "y": 11.7,
+              "label": "January wellness",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar. The small line above it opens the opener."
+            },
+            {
+              "x": 79.6,
+              "y": 11.4,
+              "label": "Budget",
+              "goesTo": "This month's budget",
+              "text": "The page before."
+            },
+            {
+              "x": 87.8,
+              "y": 11.4,
+              "label": "Reflection",
+              "goesTo": "This month's reflection",
+              "text": "The page after."
+            },
+            {
+              "x": 19.9,
+              "y": 19.1,
+              "label": "Every date",
+              "goesTo": "That day's page",
+              "text": "The dates across the top open each day."
+            },
+            {
+              "x": 37.2,
+              "y": 69.2,
+              "label": "W1 to W5",
+              "goesTo": "That week's page",
+              "text": "Opens each week."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Same habits, every day",
+              "text": "Each daily page has a check-in that links back here."
+            }
+          ]
+        },
+        {
+          "id": "reflection",
+          "name": "Reflection",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/reflection.jpg",
+          "about": "How the month went, before the next one starts.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 20.5,
+              "y": 11.7,
+              "label": "Looking back on January",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar."
+            },
+            {
+              "x": 81.0,
+              "y": 11.4,
+              "label": "Wellness",
+              "goesTo": "This month's wellness page",
+              "text": "The page before."
+            },
+            {
+              "x": 88.7,
+              "y": 11.4,
+              "label": "Notes",
+              "goesTo": "This month's notes",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Last Sunday",
+              "text": "Fill it in on the last Sunday of the month, with the month's pages open."
+            }
+          ]
+        },
+        {
+          "id": "month-notes",
+          "name": "Monthly notes",
+          "group": "monthly",
+          "image": "images/the-sunday-edit/month-notes.jpg",
+          "about": "Two note pages for each month.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 13.5,
+              "y": 11.7,
+              "label": "January notes",
+              "goesTo": "The monthly calendar",
+              "text": "Opens this month's calendar."
+            },
+            {
+              "x": 80.0,
+              "y": 11.4,
+              "label": "Reflection",
+              "goesTo": "This month's reflection",
+              "text": "The page before."
+            },
+            {
+              "x": 88.3,
+              "y": 11.4,
+              "label": "Notes 2",
+              "goesTo": "The second notes page",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "file",
+              "title": "Need more pages?",
+              "text": "The notebook has eight paper styles at the back."
+            }
+          ]
+        },
+        {
+          "id": "week",
+          "name": "Week",
+          "group": "weekly",
+          "image": "images/the-sunday-edit/week.jpg",
+          "about": "Seven days on one page, with the week's Sunday puzzle and Sunday edit.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 78.1,
+              "y": 3.5,
+              "label": "Book icon",
+              "goesTo": "This month's opener",
+              "text": "Opens this month's opener, your monthly hub."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 13.8,
+              "y": 11.7,
+              "label": "11 – 17 January",
+              "goesTo": "The monthly calendar",
+              "text": "Opens the month. The small line above it opens the opener."
+            },
+            {
+              "x": 80.6,
+              "y": 11.4,
+              "label": "Week 2",
+              "goesTo": "The previous week",
+              "text": "Moves back a week."
+            },
+            {
+              "x": 88.3,
+              "y": 11.4,
+              "label": "Week 4",
+              "goesTo": "The next week",
+              "text": "Moves on a week."
+            },
+            {
+              "x": 26.9,
+              "y": 19.3,
+              "label": "Day names",
+              "goesTo": "That day's page",
+              "text": "Each day name and Day number opens its page."
+            },
+            {
+              "x": 49.5,
+              "y": 19.2,
+              "label": "Calendar icons",
+              "goesTo": "Apple or Google Calendar",
+              "text": "Opens that day in Apple Calendar or Google Calendar."
+            },
+            {
+              "x": 64.0,
+              "y": 22.8,
+              "label": "W1 to W5",
+              "goesTo": "That week's page",
+              "text": "The mini calendar opens other weeks."
+            },
+            {
+              "x": 69.2,
+              "y": 61.7,
+              "label": "Sunday puzzle",
+              "goesTo": "The puzzle tracker",
+              "text": "Opens the list of every puzzle."
+            },
+            {
+              "x": 66.6,
+              "y": 67.8,
+              "label": "Solve it",
+              "goesTo": "This week's puzzle",
+              "text": "Opens the week's puzzle."
+            },
+            {
+              "x": 86.6,
+              "y": 67.8,
+              "label": "The Sunday Edit",
+              "goesTo": "This week's Sunday edit",
+              "text": "Opens the weekly reset."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "calendar",
+              "title": "Next week",
+              "text": "Week 4 at the top right moves you on. Week 2 goes back."
+            },
+            {
+              "icon": "link",
+              "title": "Apple or Google",
+              "text": "Each day has a link to both calendars, so use whichever you keep."
+            }
+          ]
+        },
+        {
+          "id": "sunday-edit",
+          "name": "Sunday edit",
+          "group": "weekly",
+          "image": "images/the-sunday-edit/sunday-edit.jpg",
+          "about": "The weekly reset: look back, then plan the week ahead.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 20.2,
+              "y": 9.3,
+              "label": "Title line",
+              "goesTo": "The monthly calendar",
+              "text": "Opens the month."
+            },
+            {
+              "x": 13.4,
+              "y": 11.7,
+              "label": "Edit the week",
+              "goesTo": "This week's page",
+              "text": "Back to the week."
+            },
+            {
+              "x": 81.9,
+              "y": 11.4,
+              "label": "Edit 2",
+              "goesTo": "Last week's Sunday edit",
+              "text": "Moves back a week."
+            },
+            {
+              "x": 88.8,
+              "y": 11.4,
+              "label": "Edit 4",
+              "goesTo": "Next week's Sunday edit",
+              "text": "Moves on a week."
+            },
+            {
+              "x": 89.0,
+              "y": 18.9,
+              "label": "Open week 4",
+              "goesTo": "The week ahead",
+              "text": "Opens the week you're planning."
+            },
+            {
+              "x": 53.8,
+              "y": 21.5,
+              "label": "Mon 18 to Sun 24",
+              "goesTo": "That day's page",
+              "text": "Each day of the coming week opens its page."
+            },
+            {
+              "x": 90.2,
+              "y": 52.8,
+              "label": "Solve it",
+              "goesTo": "This week's puzzle",
+              "text": "Opens the Sunday puzzle."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "calendar",
+              "title": "Every Sunday",
+              "text": "Ten minutes here makes the week ahead feel planned, not pushed."
+            },
+            {
+              "icon": "link",
+              "title": "From the week",
+              "text": "The Sunday Edit link on each week page brings you here."
+            }
+          ]
+        },
+        {
+          "id": "puzzle",
+          "name": "Sunday puzzle",
+          "group": "weekly",
+          "image": "images/the-sunday-edit/puzzle.jpg",
+          "about": "A new puzzle every Sunday, 57 in all.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "Jump up or down a level from where you are."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 20.0,
+              "y": 9.3,
+              "label": "Puzzle number",
+              "goesTo": "The puzzle tracker",
+              "text": "Opens the list of every puzzle."
+            },
+            {
+              "x": 13.4,
+              "y": 11.7,
+              "label": "Puzzle title",
+              "goesTo": "Its week",
+              "text": "Back to the week this puzzle belongs to."
+            },
+            {
+              "x": 9.1,
+              "y": 95.6,
+              "label": "Puzzle 04",
+              "goesTo": "The previous puzzle",
+              "text": "Moves back a puzzle."
+            },
+            {
+              "x": 18.1,
+              "y": 95.6,
+              "label": "Puzzle 06",
+              "goesTo": "The next puzzle",
+              "text": "Moves on a puzzle."
+            },
+            {
+              "x": 78.5,
+              "y": 95.6,
+              "label": "Answer",
+              "goesTo": "Its nudges and answers",
+              "text": "Stuck? Opens the nudge, then the answer."
+            },
+            {
+              "x": 87.3,
+              "y": 95.6,
+              "label": "Back to week",
+              "goesTo": "Its week",
+              "text": "Back to the week."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Try the nudge first",
+              "text": "Each answer page has a nudge above the answer. Cover the answer with your hand."
+            }
+          ]
+        },
+        {
+          "id": "day",
+          "name": "Day",
+          "group": "weekly",
+          "image": "images/the-sunday-edit/day.jpg",
+          "about": "One page for every day, with links to your calendar, reminders and the Sunday Edit shortcut.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "The logo at the top left of every page opens the contents. So does the list icon at the top right."
+            },
+            {
+              "x": 48.6,
+              "y": 3.5,
+              "label": "Year · Quarter · Month · Week · Day",
+              "goesTo": "This page's year, quarter, month, week or day",
+              "text": "The bar follows the page you are on. From 14 January, Week opens week 3 and Month opens January."
+            },
+            {
+              "x": 78.1,
+              "y": 3.5,
+              "label": "Book icon",
+              "goesTo": "This month's opener",
+              "text": "Your monthly hub. On any month, week or day page it opens the opener for that month."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook, with every paper style. The grid icon opens App links: calendars, shortcuts and help."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "The tabs down the right side are on every page. Tap one to jump straight to that month's calendar."
+            },
+            {
+              "x": 11.4,
+              "y": 11.7,
+              "label": "14 January",
+              "goesTo": "This week's page",
+              "text": "The date opens its week. The small line above it opens the month."
+            },
+            {
+              "x": 81.7,
+              "y": 11.4,
+              "label": "Wed 13",
+              "goesTo": "The day before",
+              "text": "Moves back a day."
+            },
+            {
+              "x": 88.9,
+              "y": 11.4,
+              "label": "Fri 15",
+              "goesTo": "The day after",
+              "text": "Moves on a day."
+            },
+            {
+              "x": 41.9,
+              "y": 21.9,
+              "label": "Google Calendar ›",
+              "goesTo": "Google Calendar",
+              "text": "Opens this day in Google Calendar."
+            },
+            {
+              "x": 45.2,
+              "y": 40.2,
+              "label": "+ on each hour",
+              "goesTo": "A new Google Calendar event",
+              "text": "Tap the small + on any hour to add it to Google Calendar."
+            },
+            {
+              "x": 51.4,
+              "y": 27.2,
+              "label": "Mini calendar",
+              "goesTo": "That week or day",
+              "text": "The W numbers and dates open each week and day."
+            },
+            {
+              "x": 76.6,
+              "y": 21.9,
+              "label": "Open",
+              "goesTo": "App links",
+              "text": "The Open heading opens the full App links page."
+            },
+            {
+              "x": 83.6,
+              "y": 24.0,
+              "label": "Apple Calendar to Mail",
+              "goesTo": "Apple Calendar, Google Calendar, Reminders, Clock or Mail",
+              "text": "Each line opens that app. Both calendars open on this date. The Apple apps work on iPad and iPhone."
+            },
+            {
+              "x": 83.6,
+              "y": 32.2,
+              "label": "Sunday Edit",
+              "goesTo": "Your Sunday Edit shortcut",
+              "text": "Runs the Sunday Edit shortcut: your apps, socials and the web in one menu. Add the shortcut first; the setup guide has the link."
+            },
+            {
+              "x": 90.5,
+              "y": 35.9,
+              "label": "Week 3 ›",
+              "goesTo": "This week's page",
+              "text": "Opens the week, beside your priorities."
+            },
+            {
+              "x": 71.2,
+              "y": 68.3,
+              "label": "Check-in",
+              "goesTo": "This month's wellness page",
+              "text": "Water, movement, sleep and mood feed the month's wellness page."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Add the shortcut",
+              "text": "The Sunday Edit link needs the free shortcut on your iPad. Get it in Setup, Using shortcuts."
+            },
+            {
+              "icon": "calendar",
+              "title": "Your calendar, your choice",
+              "text": "Apple Calendar and Google Calendar both open on today's date."
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "name": "Collections",
+          "group": "kept",
+          "image": "images/the-sunday-edit/collections.jpg",
+          "about": "Everything you keep all year: reading, projects, dates, money, the notebook and puzzles.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 66.6,
+              "y": 20.4,
+              "label": "The reading list",
+              "goesTo": "The reading list",
+              "text": "Opens your reading list."
+            },
+            {
+              "x": 46.4,
+              "y": 24.4,
+              "label": "01 to 24",
+              "goesTo": "That book's page",
+              "text": "Each number opens a book page."
+            },
+            {
+              "x": 66.6,
+              "y": 30.2,
+              "label": "Projects",
+              "goesTo": "The projects index",
+              "text": "Opens your projects."
+            },
+            {
+              "x": 46.4,
+              "y": 34.3,
+              "label": "01 to 12",
+              "goesTo": "That project's page",
+              "text": "Each number opens a project page."
+            },
+            {
+              "x": 66.6,
+              "y": 40.0,
+              "label": "Birthdays and dates",
+              "goesTo": "Birthdays and dates",
+              "text": "Opens the dates page."
+            },
+            {
+              "x": 46.8,
+              "y": 44.1,
+              "label": "Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "The months under dates open each calendar."
+            },
+            {
+              "x": 66.6,
+              "y": 49.9,
+              "label": "2027 in money",
+              "goesTo": "The money overview",
+              "text": "Opens the year in money."
+            },
+            {
+              "x": 46.8,
+              "y": 53.9,
+              "label": "Jan to Dec",
+              "goesTo": "That month's budget",
+              "text": "The months under money open each budget."
+            },
+            {
+              "x": 66.6,
+              "y": 59.7,
+              "label": "The notebook",
+              "goesTo": "The notebook",
+              "text": "Opens the notebook index."
+            },
+            {
+              "x": 47.2,
+              "y": 63.7,
+              "label": "Paper styles",
+              "goesTo": "That paper style",
+              "text": "Each style opens its first page."
+            },
+            {
+              "x": 66.6,
+              "y": 69.5,
+              "label": "Sunday puzzles",
+              "goesTo": "The puzzle tracker",
+              "text": "Opens the list of every puzzle."
+            },
+            {
+              "x": 47.4,
+              "y": 83.3,
+              "label": "Page 1 to 8",
+              "goesTo": "Nudges and answers",
+              "text": "Each opens a page of answers."
+            },
+            {
+              "x": 66.6,
+              "y": 89.1,
+              "label": "App links",
+              "goesTo": "App links",
+              "text": "Calendars, shortcuts and Lilac Desk."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "link",
+              "title": "Two ways in",
+              "text": "Tap a name to open its index, or a number to go straight to that page."
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "name": "Reading list",
+          "group": "kept",
+          "image": "images/the-sunday-edit/reading.jpg",
+          "about": "Twenty-four books, each with its own page for notes.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 79.7,
+              "y": 11.4,
+              "label": "Collections",
+              "goesTo": "The collections page",
+              "text": "Back to collections."
+            },
+            {
+              "x": 88.3,
+              "y": 11.4,
+              "label": "Book 01",
+              "goesTo": "The first book page",
+              "text": "The page after."
+            },
+            {
+              "x": 7.0,
+              "y": 26.6,
+              "label": "01 to 24",
+              "goesTo": "That book's page",
+              "text": "Each row opens its own book page."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Log as you go",
+              "text": "Write the title here when you start, then open its page for notes and favourite lines."
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "name": "Book page",
+          "group": "kept",
+          "image": "images/the-sunday-edit/book.jpg",
+          "about": "A page for each book: notes, quotes and what you thought.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 9.8,
+              "y": 11.7,
+              "label": "Book 01",
+              "goesTo": "The reading list",
+              "text": "Back to the list."
+            },
+            {
+              "x": 79.5,
+              "y": 11.4,
+              "label": "Reading list",
+              "goesTo": "The reading list",
+              "text": "Back to the list."
+            },
+            {
+              "x": 88.2,
+              "y": 11.4,
+              "label": "Book 02",
+              "goesTo": "The next book",
+              "text": "Moves on a book."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "One line",
+              "text": "Even one sentence about why you liked it is worth having a year from now."
+            }
+          ]
+        },
+        {
+          "id": "projects",
+          "name": "Projects",
+          "group": "kept",
+          "image": "images/the-sunday-edit/projects.jpg",
+          "about": "Twelve projects, each with its own page.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 25.5,
+              "y": 19.5,
+              "label": "01 to 12",
+              "goesTo": "That project's page",
+              "text": "Each Open opens its project page."
+            },
+            {
+              "x": 79.5,
+              "y": 11.4,
+              "label": "Book 24",
+              "goesTo": "The last book page",
+              "text": "The page before."
+            },
+            {
+              "x": 87.8,
+              "y": 11.4,
+              "label": "Project 01",
+              "goesTo": "The first project",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Name the next step",
+              "text": "Write one next step for each project so it's easy to pick back up."
+            }
+          ]
+        },
+        {
+          "id": "dates",
+          "name": "Birthdays and dates",
+          "group": "kept",
+          "image": "images/the-sunday-edit/dates.jpg",
+          "about": "Every month on one page, for birthdays and dates to remember.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 30.6,
+              "y": 19.0,
+              "label": "Month ›",
+              "goesTo": "That month's calendar",
+              "text": "Each month opens its calendar."
+            },
+            {
+              "x": 80.4,
+              "y": 11.4,
+              "label": "Project 12",
+              "goesTo": "The last project page",
+              "text": "The page before."
+            },
+            {
+              "x": 88.5,
+              "y": 11.4,
+              "label": "Money",
+              "goesTo": "The money overview",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "calendar",
+              "title": "Once a year",
+              "text": "Fill this in once in December and the opener for each month shows you what's coming."
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "name": "2027 in money",
+          "group": "kept",
+          "image": "images/the-sunday-edit/money.jpg",
+          "about": "The year at a glance for money, month by month.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 88.6,
+              "y": 21.3,
+              "label": "Open ›",
+              "goesTo": "That month's budget",
+              "text": "Each month opens its budget page."
+            },
+            {
+              "x": 80.1,
+              "y": 11.4,
+              "label": "Dates",
+              "goesTo": "Birthdays and dates",
+              "text": "The page before."
+            },
+            {
+              "x": 87.9,
+              "y": 11.4,
+              "label": "Notebook",
+              "goesTo": "The notebook",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "End of month",
+              "text": "Copy each month's totals here from its budget page."
+            }
+          ]
+        },
+        {
+          "id": "notebook",
+          "name": "Notebook",
+          "group": "kept",
+          "image": "images/the-sunday-edit/notebook.jpg",
+          "about": "Eight paper styles and every month's notes, all in one index.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 25.5,
+              "y": 23.0,
+              "label": "Lined",
+              "goesTo": "The first lined page",
+              "text": "Six lined pages."
+            },
+            {
+              "x": 25.5,
+              "y": 28.5,
+              "label": "Paper styles",
+              "goesTo": "That paper style",
+              "text": "Dot grid, grid, blank, Cornell, two columns, checklist and meetings."
+            },
+            {
+              "x": 40.4,
+              "y": 48.7,
+              "label": "Page 1, Page 2",
+              "goesTo": "That month's notes",
+              "text": "Each month's two note pages."
+            },
+            {
+              "x": 25.5,
+              "y": 76.1,
+              "label": "Reading list",
+              "goesTo": "The reading list",
+              "text": "The other collections are linked at the bottom."
+            },
+            {
+              "x": 64,
+              "y": 79.6,
+              "label": "Fifty-seven Sundays",
+              "goesTo": "The puzzle tracker",
+              "text": "Opens the list of every puzzle."
+            },
+            {
+              "x": 80,
+              "y": 83.1,
+              "label": "App links",
+              "goesTo": "App links",
+              "text": "Calendars and shortcuts."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "file",
+              "title": "Need more pages?",
+              "text": "In GoodNotes, tap the page in thumbnails and choose Duplicate. The links on the copy still work."
+            }
+          ]
+        },
+        {
+          "id": "lined",
+          "name": "Notebook page",
+          "group": "kept",
+          "image": "images/the-sunday-edit/lined.jpg",
+          "about": "A notebook page. Every style links back to the notebook index.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 14.9,
+              "y": 9.3,
+              "label": "Title line",
+              "goesTo": "The notebook",
+              "text": "Back to the notebook index."
+            },
+            {
+              "x": 80.3,
+              "y": 11.4,
+              "label": "Notebook",
+              "goesTo": "The notebook",
+              "text": "Back to the notebook index."
+            },
+            {
+              "x": 88.4,
+              "y": 11.4,
+              "label": "Lined 2",
+              "goesTo": "The next page",
+              "text": "Moves on a page."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Write anywhere",
+              "text": "Notebook pages have no links in the writing area, so you won't open pages by accident."
+            }
+          ]
+        },
+        {
+          "id": "puzzles",
+          "name": "Puzzle tracker",
+          "group": "kept",
+          "image": "images/the-sunday-edit/puzzles.jpg",
+          "about": "Every Sunday puzzle in the year, by month.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 9.9,
+              "y": 9.3,
+              "label": "Sunday puzzles",
+              "goesTo": "The collections page",
+              "text": "Back to collections."
+            },
+            {
+              "x": 9.6,
+              "y": 24.2,
+              "label": "Month name",
+              "goesTo": "That month's opener",
+              "text": "Each month name opens its opener."
+            },
+            {
+              "x": 17.3,
+              "y": 26.7,
+              "label": "Each puzzle",
+              "goesTo": "That puzzle",
+              "text": "Tap a puzzle to open it."
+            },
+            {
+              "x": 87.8,
+              "y": 11.4,
+              "label": "Answers 1",
+              "goesTo": "The first answers page",
+              "text": "The page after."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Tick them off",
+              "text": "Tick each puzzle when it's solved and watch the year fill up."
+            }
+          ]
+        },
+        {
+          "id": "answers",
+          "name": "Nudges and answers",
+          "group": "kept",
+          "image": "images/the-sunday-edit/answers.jpg",
+          "about": "A nudge and the answer for every puzzle.",
+          "links": [
+            {
+              "x": 8.1,
+              "y": 3.5,
+              "label": "Lilac Desk logo",
+              "goesTo": "The contents page",
+              "text": "Back to the contents from any page."
+            },
+            {
+              "x": 88.6,
+              "y": 3.5,
+              "label": "Notebook and grid icons",
+              "goesTo": "The notebook and App links",
+              "text": "The page icon opens the notebook; the grid icon opens App links."
+            },
+            {
+              "x": 98.1,
+              "y": 11.5,
+              "label": "Month tabs, Jan to Dec",
+              "goesTo": "That month's calendar",
+              "text": "Jump to any month's calendar."
+            },
+            {
+              "x": 79.3,
+              "y": 11.4,
+              "label": "Tracker",
+              "goesTo": "The puzzle tracker",
+              "text": "Back to the list of puzzles."
+            },
+            {
+              "x": 87.7,
+              "y": 11.4,
+              "label": "Answers 2",
+              "goesTo": "The next answers page",
+              "text": "Moves on a page."
+            },
+            {
+              "x": 29.8,
+              "y": 19.0,
+              "label": "Puzzle",
+              "goesTo": "That puzzle",
+              "text": "Each Puzzle link takes you back to the puzzle."
+            }
+          ],
+          "tips": [
+            {
+              "icon": "pen",
+              "title": "Nudge first",
+              "text": "Read the nudge, close the page and try again before reading the answer."
+            }
+          ]
+        }
+      ]
     },
     {
       "handle": "the-archive",
@@ -6564,6 +8898,38 @@
       "tip": "Import the file as one PDF. Importing pages separately is the most common cause of pages out of order."
     },
     {
+      "id": "cover",
+      "products": [
+        "the-sunday-edit"
+      ],
+      "card": "Change your cover",
+      "cardText": "Swap in one of the seven cover colours.",
+      "title": "Change your cover",
+      "short": "Cover",
+      "minutes": 2,
+      "icon": "file",
+      "headline": "Change <i>your cover.</i>",
+      "intro": "Your planner comes with seven cover templates in separate files: Espresso, Bordeaux, Rouge Editorial, Serene Glacier, Cashmere Linen, Champagne Rose and Blanc. Add the one you like in front of your planner.",
+      "clip": null,
+      "clipNote": "Changing the cover",
+      "tip": "The Cover link on the contents page goes to the original cover. If you delete it, that one link stops working; every other link keeps working.",
+      "steps": {
+        "goodnotes": [
+          "<b>Save the cover files</b> to Files with your planner, so you can find them in GoodNotes.",
+          "<b>Open your planner on page 1</b>, the cover.",
+          "<b>Tap the Add page icon</b> (the page with a +) in the toolbar and choose <b>Before</b>.",
+          "<b>Tap Import</b> and pick the cover in the colour you want. It lands in front of the old cover.",
+          "<b>Optional: delete the old cover.</b> Tap the four-squares icon at the top left to see your pages, tap the small arrow on the old cover and choose <b>Delete</b>."
+        ],
+        "default": [
+          "<b>Save the cover files</b> where your notes app can find them.",
+          "<b>Open your planner on page 1</b>, the cover.",
+          "<b>Use your app’s add or insert page option</b> to import the cover in the colour you want before page 1. If your app only adds pages at the end, add it there and drag it to the front in the page overview.",
+          "<b>Optional: delete the old cover</b> from the page overview."
+        ]
+      }
+    },
+    {
       "id": "links",
       "card": "Use the links",
       "cardText": "Jump between pages with a tap.",
@@ -6602,96 +8968,103 @@
       "clipNote": "Setting up the shortcut menu",
       "steps": {
         "default": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, switch to your app's reading or hand tool, tap the link, then switch back to write.",
           "<b>Allow it to open the other app.</b> If you are asked whether to open Calendar, Reminders or another app, tap <b>Open</b>. You are only asked the first time.",
           "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
           "<b>Add your own apps to the App links page.</b> If your app can add links, type each app's name in a slot and link it to the app's web address, for example https://open.spotify.com. If it can't, write each app and account in a slot so the page works as your list.",
+          "<b>Using another annotation app (Notability, Noteful, etc.)?</b> Open the Sunday Edit shortcut in the Shortcuts app, tap Goodnotes on the very first line (Open Goodnotes) and on each Split Screen Apps line, and pick your annotation app instead.",
+          "<b>Make the Sunday Edit shortcut yours.</b> It opens your planner app, then a menu of apps that open beside it in Split View. To swap one, open the Shortcuts app, tap <b>•••</b> on the Sunday Edit tile, tap the app’s name on its <b>Split Screen Apps</b> line and pick another. Keep the shortcut’s name as it is.",
+          "<b>Want zero flash into Shortcuts?</b> Add Sunday Edit to your iPad Control Center (swipe down from the top-right → tap + → Add a Control → Shortcut → pick Sunday Edit) to pop the menu directly over your planner anytime.",
           "<b>Test it.</b> Open today's day page, tap <b>Open</b> and then Apple Calendar, and come back to your notes app. If that works, every shortcut will."
         ],
         "goodnotes": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, turn on <b>Read-only mode</b> in the toolbar, tap the link, then turn it off to write again.",
           "<b>Allow it to open the other app.</b> If you are asked whether to open Calendar, Reminders or another app, tap <b>Open</b>. You are only asked the first time.",
           "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
           "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
-          "<b>Optional: open any app with Apple Shortcuts.</b> In the Shortcuts app, make a new shortcut with the <b>Open App</b> action, pick the app and name the shortcut, for example Spotify. Then link your text to <b>shortcuts://run-shortcut?name=Spotify</b>. A space in the name becomes %20, so Apple Music is <b>name=Apple%20Music</b>.",
+          "<b>Make the Sunday Edit shortcut yours.</b> It opens GoodNotes, then a menu of apps that open beside your planner in Split View. To swap one, open the Shortcuts app, tap <b>•••</b> on the Sunday Edit tile, tap the app’s name on its <b>Split Screen Apps</b> line and pick another. Keep the shortcut’s name as it is.",
+          "<b>Want zero flash into Shortcuts?</b> Add Sunday Edit to your iPad Control Center (swipe down from the top-right → tap + → Add a Control → Shortcut → pick Sunday Edit) to pop the menu directly over your planner anytime.",
           "<b>Test it.</b> Open today's day page, tap <b>Open</b> and then Apple Calendar, and come back to GoodNotes. If that works, every shortcut will."
         ],
         "goodnotes@samsung": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Turn on Read Only Mode, then tap a shortcut.</b> Or press and hold the link and choose <b>Open Link</b>.",
-          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
           "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
           "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
           "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to GoodNotes. If that works, every Google link will."
         ],
         "goodnotes@android": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Turn on Read Only Mode, then tap a shortcut.</b> Or press and hold the link and choose <b>Open Link</b>.",
-          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
           "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
           "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
           "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to GoodNotes. If that works, every Google link will."
         ],
         "goodnotes@computer": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Turn on Read Only Mode, then click a shortcut.</b> Or press and hold the link and choose <b>Open Link</b>.",
-          "<b>Use the Google links on a PC.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so on Windows use the Google Calendar links, which open in your browser.",
+          "<b>Use the Google links on a PC.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so on Windows use the Google Calendar links, which open in your browser.",
           "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
           "<b>Add your own apps to the App links page.</b> Choose the Text tool, type an app's name in a slot, select the text, tap <b>Link</b>, choose <b>Website</b> and paste the app's web address, for example https://open.spotify.com. Linked text turns underlined. Write the account you use in the Account column.",
           "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to GoodNotes. If that works, every Google link will."
         ],
         "notability": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Tap a shortcut with your finger.</b> A small menu pops up over the link; choose to open it.",
           "<b>Allow it to open the other app.</b> If you are asked whether to open Calendar, Reminders or another app, tap <b>Open</b>. You are only asked the first time.",
           "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
           "<b>Add your own apps to the App links page.</b> Add a text box in a slot and paste the app's web address, for example https://open.spotify.com. Tap the text box and Notability offers to open it. Write the account you use in the Account column.",
+          "<b>Using another annotation app (Notability, Noteful, etc.)?</b> Open the Sunday Edit shortcut in the Shortcuts app, tap Goodnotes on the very first line (Open Goodnotes) and on each Split Screen Apps line, and pick your annotation app instead.",
+          "<b>Make the Sunday Edit shortcut yours.</b> It opens your planner app, then a menu of apps that open beside it in Split View. To swap one, open the Shortcuts app, tap <b>•••</b> on the Sunday Edit tile, tap the app’s name on its <b>Split Screen Apps</b> line and pick another. Keep the shortcut’s name as it is.",
+          "<b>Want zero flash into Shortcuts?</b> Add Sunday Edit to your iPad Control Center (swipe down from the top-right → tap + → Add a Control → Shortcut → pick Sunday Edit) to pop the menu directly over your planner anytime.",
           "<b>Test it.</b> Open today's day page, tap <b>Open</b> and then Apple Calendar, and come back to Notability. If that works, every shortcut will."
         ],
         "samsungnotes": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Turn on reading mode before you tap.</b> Tap the book icon at the top, tap the shortcut, then tap the book icon again to write.",
-          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
           "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
           "<b>Use the App links page as your app list.</b> Samsung Notes can't add new links, so write each app and its account in a slot and open those apps from your home screen.",
           "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to Samsung Notes. If that works, every Google link will."
         ],
         "@samsung": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, switch to your app's reading mode, tap the link, then switch back to write.",
-          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
           "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
           "<b>Add your own apps to the App links page.</b> If your app can add links, link each app's name to its web address. If it can't, write each app and account in a slot so the page works as your list.",
           "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to your notes app. If that works, every Google link will."
         ],
         "@android": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Tap a shortcut once with your finger.</b> If the tap draws a mark instead, switch to your app's reading mode, tap the link, then switch back to write.",
-          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
+          "<b>Use the Google links.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so those five only work on an iPad. The Google Calendar links work on every device.",
           "<b>Check Google Calendar is signed in.</b> It comes on most Android tablets. Open it once and make sure it shows your own account, so the Google links open your calendar.",
           "<b>Add your own apps to the App links page.</b> If your app can add links, link each app's name to its web address. If it can't, write each app and account in a slot so the page works as your list.",
           "<b>Test it.</b> Open today's day page, tap Google Calendar in the <b>Open</b> menu, and come back to your notes app. If that works, every Google link will."
         ],
         "@computer": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Click a shortcut once.</b> If your app draws a mark instead, switch to its reading or hand tool, click the link, then switch back.",
-          "<b>Use the Google links on a computer.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts are made for iPad. On a computer, the Google Calendar links do the same job and open in your browser.",
+          "<b>Use the Google links on a computer.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit are made for iPad. On a computer, the Google Calendar links do the same job and open in your browser.",
           "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
           "<b>Add your own apps to the App links page.</b> If your app can add links, type each app's name in a slot and link it to the app's web address, for example https://open.spotify.com. If it can't, write each app and account in a slot so the page works as your list.",
           "<b>Test it.</b> Open today's day page, click Google Calendar in the <b>Open</b> menu, and come back to your planner. If that works, every Google link will."
         ],
         "notability@computer": [
-          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
+          "<b>Find the shortcuts.</b> Every day page has an <b>Open</b> menu next to its calendar: Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit. Every day on the weekly pages has an Apple and a Google Calendar icon that opens that date, and the <b>+</b> beside each hour on the schedule starts a Google Calendar event at that time.",
           "<b>Click a shortcut.</b> A small menu pops up over the link; choose to open it.",
-          "<b>Use the Google links on a computer.</b> Apple Calendar, Reminders, Clock, Mail and Shortcuts are made for iPad. On a computer, the Google Calendar links do the same job and open in your browser.",
+          "<b>Use the Google links on a computer.</b> Apple Calendar, Reminders, Clock, Mail and Sunday Edit are made for iPad. On a computer, the Google Calendar links do the same job and open in your browser.",
           "<b>Get Google Calendar ready.</b> Install the free Google Calendar app and sign in once, so the Google links open your own calendar instead of a sign-in page.",
           "<b>Add your own apps to the App links page.</b> Add a text box in a slot and paste the app's web address, for example https://open.spotify.com. Tap the text box and Notability offers to open it. Write the account you use in the Account column.",
           "<b>Test it.</b> Open today's day page, click Google Calendar in the <b>Open</b> menu, and come back to Notability. If that works, every Google link will."
         ]
       },
-      "tip": "Apple Calendar, Reminders, Clock, Mail and Shortcuts open Apple's own apps, so they work on an iPad. On Android tablets the Google Calendar links do the same job, and every page link in the planner works the same everywhere.",
+      "tip": "Apple Calendar, Reminders, Clock, Mail and Sunday Edit open Apple's own apps, so they work on an iPad. On Android tablets the Google Calendar links do the same job, and every page link in the planner works the same everywhere.",
       "galleryTitle": "Where the shortcuts are",
       "gallery": [
         {
@@ -6703,7 +9076,7 @@
               "x": 80.0,
               "y": 28.1,
               "label": "The Open menu",
-              "text": "Apple Calendar, Google Calendar, Reminders, Clock, Mail and Shortcuts, one tap each. The calendars open on this exact date."
+              "text": "Apple Calendar, Google Calendar, Reminders, Clock, Mail and Sunday Edit, one tap each. The calendars open on this exact date."
             },
             {
               "x": 41.9,
@@ -6747,7 +9120,7 @@
         {
           "src": "images/the-sunday-edit/apps.jpg",
           "title": "The App links page",
-          "about": "Blank slots for the apps you plan with, grouped by what they are for, plus Lilac Desk links.",
+          "about": "Slots for the apps you plan with, grouped by what they are for, plus Lilac Desk links.",
           "links": [
             {
               "x": 6.0,
@@ -6765,11 +9138,19 @@
               "x": 71.7,
               "y": 92.5,
               "label": "Lilac Desk links",
-              "text": "The shop, the Handbook and an email to me."
+              "text": "The shop, the Handbook, the Sunday Edit shortcut and an email to me."
             }
           ]
         }
-      ]
+      ],
+      "required": {
+        "kicker": "Required before the Sunday Edit link works",
+        "title": "Add the Sunday Edit shortcut to your iPad",
+        "text": "The <b>Sunday Edit</b> link at the bottom of every day page’s Open menu runs a shortcut that has to be on your iPad first. Tap the button, then tap <b>Add Shortcut</b>. Keep its name exactly <b>Sunday Edit</b>, or the planner won’t find it.",
+        "href": "https://www.icloud.com/shortcuts/a6bfdb58b0b94ca3a412e9cab1955119",
+        "label": "Add the Sunday Edit shortcut",
+        "other": "The Sunday Edit link uses Apple Shortcuts, so it only works on an iPad. Every other link in the planner works on your device."
+      }
     },
     {
       "id": "basics",

@@ -123,6 +123,15 @@
   /* Videos stay hidden everywhere until at least one has a src in data/products.json */
   function hasVideos() { return (D.videos || []).some(function (v) { return v.src; }); }
   function navItems() { return hasVideos() ? NAV : NAV.filter(function (n) { return n[3] !== 'videos'; }); }
+  // a step a product can't work without (e.g. The Sunday Edit's shortcut): a callout right under the intro
+  function reqBox(g) {
+    var r = g.required; if (!r) return '';
+    if (state.device !== 'ipad') return '<section class="card" style="margin-top:26px;max-width:880px;padding:18px 22px"><p class="bd" style="margin:0">' + r.other + '</p></section>';
+    var ready = r.href && /^https:\/\//.test(r.href);
+    return '<section class="card" style="margin-top:26px;max-width:880px;padding:22px 24px;border-left:3px solid var(--ink)"><div class="cap">' + esc(r.kicker) + '</div>' +
+      '<h2 style="margin:10px 0 0;font-size:20px">' + esc(r.title) + '</h2><p class="bd" style="margin:10px 0 18px">' + r.text + '</p>' +
+      (ready ? '<a class="pill" href="' + r.href + '" target="_blank" rel="noopener">' + esc(r.label) + '</a>' : '') + '</section>';
+  }
   function tabItems() { return hasVideos() ? TABS : TABS.map(function (n) { return n[3] === 'videos' ? ['dev', 'Apps', 'apps.html', 'apps'] : n; }); }
 
   function chrome(page) {
@@ -345,7 +354,7 @@
     var next = isStep && si < SETUP().length - 1 ? guide(SETUP()[si + 1]) : null;
     var related = D.guides.filter(function (x) { return forProduct(x) && x.id !== g.id && !(SETUP().indexOf(x.id) > -1 && isStep) && (x.id !== 'dates' || (p && p.version === 'undated')); }).slice(0, 3);
     c.innerHTML = '<div class="wrap">' + crumb(isStep ? 'Getting started' : 'Guides') +
-      '<section class="ph"><div class="lb">// ' + (isStep ? 'GETTING STARTED &nbsp;·&nbsp; STEP ' + (si + 1) + ' OF ' + SETUP().length : 'GUIDE') + '</div><h1>' + g.headline + '</h1><p class="bd">' + esc(g.intro) + '</p></section>' + stepRow +
+      '<section class="ph"><div class="lb">// ' + (isStep ? 'GETTING STARTED &nbsp;·&nbsp; STEP ' + (si + 1) + ' OF ' + SETUP().length : 'GUIDE') + '</div><h1>' + g.headline + '</h1><p class="bd">' + esc(g.intro) + '</p></section>' + reqBox(g) + stepRow +
       '<section class="gl2"><div>' +
       (g.clip ? '<div class="card" style="padding:14px">' + clipBox(g.clip, g.clipNote, true) + '</div>' : '') +
       (g.gallery ? carousel(g.gallery, g.galleryTitle) : '') +
