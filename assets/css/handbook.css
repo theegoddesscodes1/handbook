@@ -234,7 +234,7 @@ details .ans{padding:0 44px 20px 0;font-size:14.5px;line-height:24px;color:var(-
   .msg{right:16px;bottom:calc(84px + env(safe-area-inset-bottom));min-height:48px;padding:0 20px;font-size:14px}
   .content{padding-bottom:48px}
   .content.flush{padding-bottom:0}
-  .foot{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
+  .foot.wrap{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
   .wrap{padding:0 20px}
   .topbar{height:auto;min-height:46px;padding:12px 0}
   .topbar .ctx{font-size:10px}
@@ -244,7 +244,7 @@ details .ans{padding:0 44px 20px 0;font-size:14.5px;line-height:24px;color:var(-
   .bd{font-size:14px;line-height:23px}
   .sec{margin-top:40px}
   .hero{grid-template-columns:1fr;gap:0;padding:18px 0 0}
-  .hero .img{order:-1;height:200px;border-radius:10px;margin-bottom:26px}
+  .hero .img{order:-1;height:auto;aspect-ratio:4/3;max-height:520px;border-radius:10px;margin-bottom:26px}
   .hero .acts{flex-direction:column;align-items:stretch!important}
   .hero .acts .pill{width:100%}
   .hero .skip{align-items:center!important}
@@ -260,8 +260,9 @@ details .ans{padding:0 44px 20px 0;font-size:14.5px;line-height:24px;color:var(-
   summary{font-size:15px;min-height:54px}
   .gl2,.mg{grid-template-columns:1fr;gap:20px}
   .side{position:static}
+  .steps{position:relative;padding-bottom:30px}
   .steps a .t{font-size:0}
-  .steps a.cur .t{font-size:12.5px;overflow:visible;position:relative;z-index:1}
+  .steps a.cur .t{position:absolute;left:0;right:0;bottom:0;margin:0;font-size:12.5px}
   .tips{grid-template-columns:1fr;gap:12px}
   .chs{gap:12px}
   .ch{padding:16px;gap:12px}
