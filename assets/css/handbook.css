@@ -244,7 +244,7 @@ details .ans{padding:0 44px 20px 0;font-size:14.5px;line-height:24px;color:var(-
   .bd{font-size:14px;line-height:23px}
   .sec{margin-top:40px}
   .hero{grid-template-columns:1fr;gap:0;padding:18px 0 0}
-  .hero .img{order:-1;height:auto;aspect-ratio:4/3;max-height:520px;border-radius:10px;margin-bottom:26px}
+  .hero .img{order:-1;height:200px;border-radius:10px;margin-bottom:26px}
   .hero .acts{flex-direction:column;align-items:stretch!important}
   .hero .acts .pill{width:100%}
   .hero .skip{align-items:center!important}
